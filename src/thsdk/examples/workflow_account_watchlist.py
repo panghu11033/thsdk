@@ -2,20 +2,17 @@ import thsdk
 
 thsdk.auth()
 
-watchlist = thsdk.get_account_watchlist()
-groups = thsdk.get_account_watchlist_groups()
+watchlist = thsdk.watchlist()
+groups = thsdk.watchlist_groups()
 
-securities = watchlist.to_dict("records")
-group_items = groups.to_dict("records")
-
-print(f"账号自选：{len(securities)} 只")
-print(f"自选分组：{len(group_items)} 个")
-for group in group_items:
-    members = group.get("securities") or []
-    print(f"- {group.get('name') or '未命名分组'}：{len(members)} 只")
+securities = (watchlist.securities or []) if watchlist else []
+group_items = (groups.groups or {}) if groups else {}
+thsdk.print({"自选证券数": len(securities)})
+if group_items:
+    thsdk.print([
+        {"分组": group.name, "证券数": len(group.securities or [])}
+        for group in group_items.values() if group is not None
+    ])
 
 if securities:
-    print("\n第一只自选证券最近 5 条日 K：")
-    print(thsdk.get_price(securities[0], count=5))
-else:
-    print("\n当前账号没有自选证券。")
+    thsdk.print(thsdk.get_price(securities[0], count=5), title=securities[0])

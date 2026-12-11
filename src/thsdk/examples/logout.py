@@ -5,4 +5,4 @@ EXECUTE = False
 
 if EXECUTE:
     thsdk.logout()
-    print("已退出并删除当前目录的会话")
+    thsdk.print({"状态": "已退出并删除当前目录的会话"})

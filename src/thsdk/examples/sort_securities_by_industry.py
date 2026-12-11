@@ -7,4 +7,4 @@ result = thsdk.sort_securities_by_industry(
     sort_count=10,
     sort_order="D",
 )
-print(result)
+thsdk.print(result)

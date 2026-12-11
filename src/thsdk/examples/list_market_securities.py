@@ -6,4 +6,4 @@ result = thsdk.list_market_securities(
     sort_begin=0,
     sort_count=10,
 )
-print(result)
+thsdk.print(result)

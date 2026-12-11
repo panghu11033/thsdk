@@ -6,4 +6,4 @@ result = thsdk.list_block_constituents(
     sort_begin=0,
     sort_count=10,
 )
-print(result)
+thsdk.print(result)

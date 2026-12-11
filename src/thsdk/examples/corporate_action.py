@@ -2,4 +2,4 @@ import thsdk
 
 thsdk.auth()
 result = thsdk.corporate_action("USHA600519", count=10)
-print(result)
+thsdk.print([{"日期": action.Date, "摘要": action.Summary} for action in result or []])

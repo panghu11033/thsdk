@@ -9,4 +9,4 @@ result = thsdk.list_security_news_events(
         "end": "2026-09-02T23:59:59+08:00",
     },
 )
-print(result)
+thsdk.print(result)

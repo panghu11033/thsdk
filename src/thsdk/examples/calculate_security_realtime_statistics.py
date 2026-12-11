@@ -8,4 +8,4 @@ result = thsdk.calculate_security_realtime_statistics(
         thsdk.RealtimeStatsMetric.LIMIT_UP_TYPE,
     ],
 )
-print(result)
+thsdk.print(result)

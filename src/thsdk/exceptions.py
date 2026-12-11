@@ -19,8 +19,12 @@ class APIError(THSDKError):
         message: str,
         *,
         retry_after_ms: int | None = None,
+        data: object = None,
+        missing: tuple[str, ...] = (),
     ):
         self.code = code
         self.message = message
         self.retry_after_ms = retry_after_ms
+        self.data = data
+        self.missing = missing
         super().__init__(f"{code}: {message}" if code else message)

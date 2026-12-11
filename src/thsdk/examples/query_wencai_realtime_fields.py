@@ -16,4 +16,4 @@ result = thsdk.query_wencai_realtime_fields(
         }
     ],
 )
-print(result)
+thsdk.print(result)

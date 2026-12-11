@@ -12,6 +12,7 @@ from typing import Any
 from ._qr_display import print_qr_challenge
 from ._runtime import _RuntimeBridge
 from .exceptions import APIError, AuthenticationError, NotAuthenticatedError
+from .models import _WRITE_METHODS
 
 
 _ACCOUNT_MAC_SEED = b"thsdk-account-mac-v1\0"
@@ -106,6 +107,7 @@ class _Client:
             code, message, retry_after_ms = self._error(response)
             can_retry = (
                 attempt == 0
+                and method not in _WRITE_METHODS
                 and code == "rate_limited"
                 and retry_after_ms is not None
                 and retry_after_ms <= _MAX_RATE_LIMIT_RETRY_MS
@@ -113,7 +115,15 @@ class _Client:
             if can_retry and deadline is not None:
                 can_retry = time.monotonic() + retry_after_ms / 1000 < deadline
             if not can_retry:
-                raise APIError(code, message, retry_after_ms=retry_after_ms)
+                detail = response.get("error") or {}
+                missing = detail.get("missing", ()) if isinstance(detail, dict) else ()
+                raise APIError(
+                    code,
+                    message,
+                    retry_after_ms=retry_after_ms,
+                    data=response.get("data"),
+                    missing=tuple(missing) if isinstance(missing, list) else (),
+                )
             time.sleep(retry_after_ms / 1000)
             if deadline is not None:
                 remaining = deadline - time.monotonic()
@@ -318,7 +328,18 @@ class _Client:
                     maximum=_MAX_TIMEOUT_SECONDS,
                 )
             timeout_ms = None if timeout is None else _timeout_milliseconds(timeout)
-            return self._invoke(method, params, timeout_ms=timeout_ms)
+            try:
+                return self._invoke(method, params, timeout_ms=timeout_ms)
+            except APIError as exc:
+                if exc.code in {"session_rejected", "not_authenticated"}:
+                    with self._state_lock:
+                        self._authenticated = False
+                raise
+
+    def _request_public(self, method: str, params: Any = None, *, timeout: float | None = None) -> Any:
+        """Execute a query whose native method does not require a session."""
+        timeout_ms = None if timeout is None else _timeout_milliseconds(timeout)
+        return self._invoke(method, params, timeout_ms=timeout_ms)
 
     def logout(self) -> None:
         with self._auth_lock:

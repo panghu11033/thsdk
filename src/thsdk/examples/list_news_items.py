@@ -8,4 +8,4 @@ result = thsdk.list_news_items(
     summary_mode=thsdk.InfoSummaryMode.ENABLED,
     advertorial=False,
 )
-print(result)
+thsdk.print(result)

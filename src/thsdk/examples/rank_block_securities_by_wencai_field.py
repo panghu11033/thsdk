@@ -17,4 +17,4 @@ result = thsdk.rank_block_securities_by_wencai_field(
     limit=10,
     sort_order="D",
 )
-print(result)
+thsdk.print(result)

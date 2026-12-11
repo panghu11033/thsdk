@@ -1,4 +1,4 @@
 import thsdk
 
 result = thsdk.auth_qrcode()
-print(result)
+thsdk.print({"登录成功": result})

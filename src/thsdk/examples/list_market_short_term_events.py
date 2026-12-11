@@ -7,4 +7,4 @@ result = thsdk.list_market_short_term_events(
     securities=["USHA600519"],
     max_count=10,
 )
-print(result)
+thsdk.print(result)

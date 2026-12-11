@@ -5,4 +5,4 @@ result = thsdk.list_security_order_books(
     securities=["USHA600519", "USZA300033"],
     depth="5",
 )
-print(result)
+thsdk.print(result)

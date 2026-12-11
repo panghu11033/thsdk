@@ -1,5 +1,4 @@
 import thsdk
 
 thsdk.auth()
-result = thsdk.list_futures_related_securities()
-print(result)
+thsdk.print(thsdk.list_futures_related_securities())

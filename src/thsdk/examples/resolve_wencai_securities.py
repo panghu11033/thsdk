@@ -5,4 +5,4 @@ result = thsdk.resolve_wencai_securities(
     query="市盈率小于20",
     limit=10,
 )
-print(result)
+thsdk.print(result)

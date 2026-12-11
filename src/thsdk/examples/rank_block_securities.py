@@ -8,4 +8,4 @@ result = thsdk.rank_block_securities(
     sort_id="55",
     sort_order="D",
 )
-print(result)
+thsdk.print(result)

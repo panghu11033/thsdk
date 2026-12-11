@@ -1,5 +1,4 @@
 import thsdk
 
 thsdk.auth()
-result = thsdk.list_related_security_performances(security="USZA300033")
-print(result)
+thsdk.print(thsdk.list_related_security_performances(security="USZA300033"))

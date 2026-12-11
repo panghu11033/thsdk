@@ -21,7 +21,7 @@ _COMPONENT_LAYOUT = {
     "Windows": ("windows", "hq.dll"),
 }
 
-_ABI_VERSION = "2.0.0"
+_ABI_VERSION = "3.0.0"
 _MAX_REQUEST_BYTES = 1 << 20
 _MAX_METHOD_BYTES = 128
 _MAX_JSON_DEPTH = 64
@@ -76,9 +76,7 @@ class _RuntimeBridge:
         if runtime_version != _ABI_VERSION:
             raise THSDKError("THSDK 运行组件版本不兼容，请重新安装")
 
-        # ABI 2.0.0 existed before strict request decoding. Probe behavior rather
-        # than trusting the unchanged version string so an older component cannot
-        # silently accept misspelled or unknown request fields.
+        # Verify the strict request decoder before checking the method inventory.
         strict_probe = self._handshake_call(
             "version",
             {"thsdk_protocol_probe": True},
@@ -87,11 +85,14 @@ class _RuntimeBridge:
         if strict_probe.get("ok") or strict_error.get("code") != "invalid_request":
             raise THSDKError("THSDK 运行组件请求协议过旧，请安装最新版运行组件")
 
-        from ._method_manifest import NATIVE_METHOD_NAMES
+        from .models import _WRITE_METHODS
+        from .quotes import _RESULT_TYPES
 
         methods = self._handshake_call("methods")
         runtime_methods = methods.get("data") if methods.get("ok") else None
-        if runtime_methods != sorted(NATIVE_METHOD_NAMES):
+        # The bundled Linux and Windows components still have the earlier inventory.
+        legacy_methods = _RESULT_TYPES.keys() - _WRITE_METHODS - {"super_order_book_snapshots"}
+        if runtime_methods not in (sorted(_RESULT_TYPES), sorted(legacy_methods)):
             raise THSDKError("THSDK 运行组件方法清单不兼容，请重新安装")
 
     def _handshake_call(self, method: str, params: Any = None) -> dict[str, Any]:

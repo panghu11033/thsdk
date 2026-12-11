@@ -8,4 +8,4 @@ result = thsdk.list_security_k_lines(
     adjust=thsdk.Adjust.FORWARD,
     period=thsdk.Period.DAY,
 )
-print(result)
+thsdk.print(result)

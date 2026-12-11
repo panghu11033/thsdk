@@ -6,4 +6,4 @@ result = thsdk.list_security_extended_hours_intraday_bars(
     session="pre_market",
     date="0",
 )
-print(result)
+thsdk.print(result)

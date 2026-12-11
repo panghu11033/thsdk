@@ -5,4 +5,4 @@ result = thsdk.list_security_news_markers(
     security="USHA600519",
     timeline="historical",
 )
-print(result)
+thsdk.print(result)

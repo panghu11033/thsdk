@@ -1,4 +1,4 @@
 import thsdk
 
 result = thsdk.method_inventory()
-print(result)
+thsdk.print([{"方法": name} for name in result], max_rows=None)

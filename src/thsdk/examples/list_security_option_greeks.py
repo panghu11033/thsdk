@@ -8,4 +8,4 @@ result = thsdk.list_security_option_greeks(
         thsdk.OptionGreeksMetric.DELTA,
     ],
 )
-print(result)
+thsdk.print(result)

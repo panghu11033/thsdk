@@ -6,4 +6,4 @@ result = thsdk.list_news_flash_items(
     page=1,
     page_size=10,
 )
-print(result)
+thsdk.print(result)

@@ -5,4 +5,4 @@ result = thsdk.list_security_ticks(
     security="USHA600519",
     window={"count": 10},
 )
-print(result)
+thsdk.print(result)

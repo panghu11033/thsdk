@@ -8,4 +8,4 @@ result = thsdk.list_index_call_auction_quotes(
     },
     phase="opening",
 )
-print(result)
+thsdk.print(result)

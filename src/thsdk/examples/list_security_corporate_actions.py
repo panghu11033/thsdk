@@ -8,4 +8,4 @@ result = thsdk.list_security_corporate_actions(
     adjust=thsdk.Adjust.NONE,
     period=thsdk.Period.DAY,
 )
-print(result)
+thsdk.print(result)

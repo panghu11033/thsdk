@@ -8,4 +8,4 @@ result = thsdk.rank_securities_by_realtime_statistic(
     sort_begin=0,
     sort_count=10,
 )
-print(result)
+thsdk.print(result)

@@ -6,4 +6,4 @@ result = thsdk.query_wencai(
     markets=["USHA", "USZA"],
     limit=10,
 )
-print(result)
+thsdk.print(result)

@@ -7,4 +7,4 @@ result = thsdk.list_security_daily_k_lines_with_previous_close(
     end=0,
     adjust=thsdk.Adjust.NONE,
 )
-print(result)
+thsdk.print(result)

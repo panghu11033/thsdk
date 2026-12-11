@@ -2,4 +2,4 @@ import thsdk
 
 thsdk.auth()
 _ = thsdk.account_permissions()
-print("请求完成，返回内容未展示")
+thsdk.print({"状态": "请求完成"})
