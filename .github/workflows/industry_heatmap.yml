@@ -1,0 +1,57 @@
+name: Industry Capital Flow Heatmap
+
+on:
+  schedule:
+    - cron: '0 2 * * *'    # 北京时间每天 10:00
+  workflow_dispatch:
+  # PyPI 同步会覆盖 README，完成后只补回已有热力图的引用。
+  workflow_run:
+    workflows: ["Sync thsdk from PyPI"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency: industry-heatmap-${{ github.ref }}
+
+jobs:
+  update-heatmap:
+    if: >-
+      github.ref_type == 'branch' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == github.event.repository.default_branch))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Update industry heatmap and README
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_run" ]]; then
+            python scripts/industry_heatmap.py --readme-only
+          else
+            python -m pip install --upgrade thsdk
+            python scripts/industry_heatmap.py
+            git add -- data/industry_flow.json data/industry_heatmap.svg
+          fi
+
+      - name: Commit and push changes
+        run: |
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git commit -m "自动更新行业资金热力图"
+          git push origin "HEAD:$GITHUB_REF"
+

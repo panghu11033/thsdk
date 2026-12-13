@@ -6,44 +6,41 @@ on:
     - cron: '35 7 * * *'    # 北京时间每天 15:35
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency: industry-constituents-${{ github.ref }}
+
 jobs:
   update-industry-constituents-data:
+    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 10
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          ref: ${{ github.ref }}
 
-      - name: Setup Python environment
-        uses: actions/setup-python@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
+      - name: Update industry constituents
         run: |
-          pip install thsdk
-
-      - name: Run script
-        run: |
-          python industry_constituents.py
+          python -m pip install --upgrade thsdk
+          python scripts/industry_constituents.py
 
       - name: Commit and push changes
-        env:
-          TZ: 'Asia/Shanghai'
         run: |
+          git add -- data/industry_constituents.csv
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          
-          if [ -n "$(git status --porcelain data/)" ]; then
-            echo "Detected changes in data/ directory, preparing to commit..."
-            git add data/
-            git commit -m "自动更新: $(date +'%Y-%m-%d %H:%M:%S') - 行业成分股数据" || true
-            git push
-          else
-            echo "No changes in data/ directory, skipping commit"
-          fi
+          git commit -m "自动更新行业成分股数据"
+          git push origin "HEAD:$GITHUB_REF"
+
 
