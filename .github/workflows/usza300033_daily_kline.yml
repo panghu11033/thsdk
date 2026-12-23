@@ -1,10 +1,9 @@
-name: Industry Capital Flow Heatmap
+name: USZA300033 Daily K-Line SVG
 
 on:
   schedule:
-    - cron: '0 2 * * *'    # 北京时间每天 10:00
+    - cron: '0 2 * * *' # 北京时间每天 10:00
   workflow_dispatch:
-  # PyPI 同步会覆盖 README，完成后只补回已有热力图的引用。
   workflow_run:
     workflows: ["Sync thsdk from PyPI"]
     types: [completed]
@@ -12,10 +11,10 @@ on:
 permissions:
   contents: write
 
-concurrency: industry-heatmap-${{ github.ref }}
+concurrency: usza300033-daily-kline-${{ github.ref }}
 
 jobs:
-  update-heatmap:
+  update-daily-kline:
     if: >-
       github.ref_type == 'branch' &&
       (github.event_name != 'workflow_run' ||
@@ -33,14 +32,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Update industry heatmap and README
+      - name: Generate daily K-line SVG and OHLC data
         run: |
           if [[ "$GITHUB_EVENT_NAME" == "workflow_run" ]]; then
-            python scripts/industry_heatmap.py --readme-only
+            python scripts/daily_kline_svg.py --readme-only
           else
             python -m pip install --upgrade thsdk
-            python scripts/industry_heatmap.py
-            git add -- data/industry_flow.json data/industry_heatmap.svg
+            python scripts/daily_kline_svg.py
+            git add -- data/usza300033_daily_kline.svg data/usza300033_daily_kline.json
           fi
 
       - name: Commit and push changes
@@ -52,6 +51,6 @@ jobs:
           fi
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git commit -m "自动更新行业资金热力图"
+          git commit -m "自动更新 USZA300033 日K线图"
           git push origin "HEAD:$GITHUB_REF"
 
