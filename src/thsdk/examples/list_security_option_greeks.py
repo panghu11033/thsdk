@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_option_greeks(
@@ -8,4 +9,4 @@ result = thsdk.list_security_option_greeks(
         thsdk.OptionGreeksMetric.DELTA,
     ],
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

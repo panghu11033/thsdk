@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.list_market_change_events())
+result = thsdk.list_market_change_events()
+print(pd.DataFrame(result))

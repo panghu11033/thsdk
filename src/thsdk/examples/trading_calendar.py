@@ -3,6 +3,8 @@
 from datetime import date
 
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.calendar(date(2026, 12, 1), date(2026, 12, 9)))
+result = thsdk.calendar(date(2026, 12, 1), date(2026, 12, 9))
+print(pd.DataFrame(result.dates if result is not None else None, columns=["date"]))

@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.bond_quotes_by_code(["USHD113678"]))
+result = thsdk.bond_quotes_by_code(["USHD113678"])
+print(pd.DataFrame(result))

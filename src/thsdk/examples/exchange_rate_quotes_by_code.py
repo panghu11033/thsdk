@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.exchange_rate_quotes_by_code(["UFXBGBPUSD"]))
+result = thsdk.exchange_rate_quotes_by_code(["UFXBGBPUSD"])
+print(pd.DataFrame(result))

@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_index_call_auction_quotes(
@@ -8,4 +9,4 @@ result = thsdk.list_index_call_auction_quotes(
     },
     phase="opening",
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

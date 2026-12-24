@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.recent_ipo_stock_quotes(limit=5))
+result = thsdk.recent_ipo_stock_quotes(limit=5)
+print(pd.DataFrame(result))

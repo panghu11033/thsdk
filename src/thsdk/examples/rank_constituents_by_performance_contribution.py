@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.rank_constituents_by_performance_contribution(
@@ -12,4 +13,4 @@ result = thsdk.rank_constituents_by_performance_contribution(
     valid_begin=0,
     valid_end=0,
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

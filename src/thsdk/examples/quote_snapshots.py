@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.quote_snapshots(["USHA600519", "USZA000001"]))
+result = thsdk.quote_snapshots(["USHA600519", "USZA000001"])
+print(pd.DataFrame(result))

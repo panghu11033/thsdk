@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_extended_hours_ticks(
@@ -9,4 +10,4 @@ result = thsdk.list_security_extended_hours_ticks(
         "end": "2026-09-02T09:30:00-04:00",
     },
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

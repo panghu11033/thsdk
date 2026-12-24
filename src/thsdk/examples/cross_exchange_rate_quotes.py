@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.cross_exchange_rate_quotes(limit=5))
+result = thsdk.cross_exchange_rate_quotes(limit=5)
+print(pd.DataFrame(result))

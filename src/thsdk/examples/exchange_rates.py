@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.exchange_rates("UFXB", sort_count=5))
+result = thsdk.exchange_rates("UFXB", sort_count=5)
+print(pd.DataFrame(result.rates if result is not None else None))

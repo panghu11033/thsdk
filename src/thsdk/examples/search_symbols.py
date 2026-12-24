@@ -1,5 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.search_symbols("同花顺", market="USZA")
-thsdk.print(result)
+print(pd.DataFrame(result))

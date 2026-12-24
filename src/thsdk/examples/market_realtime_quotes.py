@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.market_realtime_quotes(["UNQSAAPL"]))
+result = thsdk.market_realtime_quotes(["UNQSAAPL"])
+print(pd.DataFrame(result))

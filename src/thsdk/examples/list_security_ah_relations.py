@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.list_security_ah_relations(security="USHA601318"))
+result = thsdk.list_security_ah_relations(security="USHA601318")
+print(pd.DataFrame(result))

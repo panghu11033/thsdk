@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_extended_hours_intraday_bars(
@@ -6,4 +7,4 @@ result = thsdk.list_security_extended_hours_intraday_bars(
     session="pre_market",
     date="0",
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

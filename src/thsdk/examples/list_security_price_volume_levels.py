@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.list_security_price_volume_levels(security="USHA600519"))
+result = thsdk.list_security_price_volume_levels(security="USHA600519")
+print(pd.DataFrame(result))

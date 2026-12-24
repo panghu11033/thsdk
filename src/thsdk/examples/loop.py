@@ -3,6 +3,7 @@
 import time
 
 import thsdk
+import pandas as pd
 
 
 CALLS = 100
@@ -41,5 +42,5 @@ for index in range(1, CALLS + 1):
         "重试等待 (ms)": retry_after_ms,
     })
 
-thsdk.print(events, max_rows=None)
-thsdk.print({"总次数": CALLS, "成功": succeeded, "限频": limited, "限频消息": rate_limit_message})
+print(pd.DataFrame(events).to_string(index=False))
+print({"总次数": CALLS, "成功": succeeded, "限频": limited, "限频消息": rate_limit_message})

@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.important_index_quotes(limit=5))
+result = thsdk.important_index_quotes(limit=5)
+print(pd.DataFrame(result))

@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.market_intraday_bars("UFXBGBPUSD", "0"))
+result = thsdk.market_intraday_bars("UFXBGBPUSD", "0")
+print(pd.DataFrame(result))

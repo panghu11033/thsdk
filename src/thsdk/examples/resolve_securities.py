@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.resolve_securities(codes=["300033", "600519"]))
+result = thsdk.resolve_securities(codes=["300033", "600519"])
+print(pd.DataFrame(result))

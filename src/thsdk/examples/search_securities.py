@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.search_securities(pattern="同花顺", market="USZA"))
+result = thsdk.search_securities(pattern="同花顺", market="USZA")
+print(pd.DataFrame(result))

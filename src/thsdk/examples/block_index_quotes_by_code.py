@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.block_index_quotes_by_code(["URFI885907"]))
+result = thsdk.block_index_quotes_by_code(["URFI885907"])
+print(pd.DataFrame(result))

@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.query_wencai_securities(
@@ -6,4 +7,6 @@ result = thsdk.query_wencai_securities(
     markets=["USHA", "USZA"],
     limit=10,
 )
-thsdk.print(result)
+if result is not None:
+    print("证券总数", result.total)
+print(pd.DataFrame(result.items if result is not None else None))

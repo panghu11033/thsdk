@@ -1,7 +1,10 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 mapping = thsdk.industry("USZA300033")
-thsdk.print(mapping)
+print(mapping)
 if mapping is not None:
-    thsdk.print(thsdk.industry_children(mapping.industry), title="子行业")
+    children = thsdk.industry_children(mapping.industry)
+    print("子行业")
+    print(pd.DataFrame(children))

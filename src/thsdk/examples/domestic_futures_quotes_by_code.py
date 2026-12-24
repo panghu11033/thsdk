@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.domestic_futures_quotes_by_code(["UCFSzn9999"]))
+result = thsdk.domestic_futures_quotes_by_code(["UCFSzn9999"])
+print(pd.DataFrame(result))

@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_daily_k_lines_with_previous_close(
@@ -7,4 +8,4 @@ result = thsdk.list_security_daily_k_lines_with_previous_close(
     end=0,
     adjust=thsdk.Adjust.NONE,
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

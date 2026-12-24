@@ -21,7 +21,6 @@ _COMPONENT_LAYOUT = {
     "Windows": ("windows", "hq.dll"),
 }
 
-_ABI_VERSION = "3.0.0"
 _MAX_REQUEST_BYTES = 1 << 20
 _MAX_METHOD_BYTES = 128
 _MAX_JSON_DEPTH = 64
@@ -70,11 +69,6 @@ class _RuntimeBridge:
         self._component.CallAlloc.restype = ctypes.c_void_p
         self._component.FreeResult.argtypes = [ctypes.c_void_p]
         self._component.FreeResult.restype = None
-
-        version = self._handshake_call("version")
-        runtime_version = (version.get("data") or {}).get("abi_version") if version.get("ok") else None
-        if runtime_version != _ABI_VERSION:
-            raise THSDKError("THSDK 运行组件版本不兼容，请重新安装")
 
         # Verify the strict request decoder before checking the method inventory.
         strict_probe = self._handshake_call(

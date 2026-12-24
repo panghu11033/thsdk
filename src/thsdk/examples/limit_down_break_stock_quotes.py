@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.limit_down_break_stock_quotes(limit=5))
+result = thsdk.limit_down_break_stock_quotes(limit=5)
+print(pd.DataFrame(result))

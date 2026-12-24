@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.asia_pacific_index_quotes(limit=5))
+result = thsdk.asia_pacific_index_quotes(limit=5)
+print(pd.DataFrame(result))

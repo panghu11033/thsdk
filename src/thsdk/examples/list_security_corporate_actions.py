@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_corporate_actions(
@@ -8,4 +9,4 @@ result = thsdk.list_security_corporate_actions(
     adjust=thsdk.Adjust.NONE,
     period=thsdk.Period.DAY,
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

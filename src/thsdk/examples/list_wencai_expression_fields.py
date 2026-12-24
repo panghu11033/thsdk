@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.list_wencai_expression_fields("市盈率小于20"))
+result = thsdk.list_wencai_expression_fields("市盈率小于20")
+print(pd.DataFrame(result))

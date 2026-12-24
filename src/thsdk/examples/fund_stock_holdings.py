@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.fund_stock_holdings("110011"))
+result = thsdk.fund_stock_holdings("110011")
+print(pd.DataFrame(result))

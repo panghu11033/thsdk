@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.fund_realtime_snapshots("etf", ["USHJ510050"]))
+result = thsdk.fund_realtime_snapshots("etf", ["USHJ510050"])
+print(pd.DataFrame(result.funds if result is not None else None))

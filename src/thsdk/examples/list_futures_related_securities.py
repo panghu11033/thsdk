@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.list_futures_related_securities())
+result = thsdk.list_futures_related_securities()
+print(pd.DataFrame(result))

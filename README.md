@@ -1,7 +1,5 @@
 # THSDK
 
-![USZA300033 近100个交易日日K线](./data/usza300033_daily_kline.svg)
-
 THSDK 是面向 Python 的同步证券数据 SDK，覆盖股票、指数、基金、债券、外汇、期货与期权，以及板块、资讯、问财选股和账号自选管理。
 
 当前版本只提供 同步查询与账号自选管理，不包含订阅、Level-2 或任意原始方法分发入口。
@@ -11,13 +9,6 @@ THSDK 是面向 Python 的同步证券数据 SDK，覆盖股票、指数、基�
 ```bash
 python -m pip install --upgrade thsdk
 ```
-
-`thsdk.print()` 在输出查询结果时使用 pandas。使用表格打印或运行示例时安装 pandas 扩展。
-
-```bash
-python -m pip install --upgrade 'thsdk[pandas]'
-```
-
 
 ## 认证
 
@@ -46,13 +37,13 @@ import thsdk
 thsdk.auth()
 
 daily = thsdk.get_price("USHA600519", frequency="daily", count=20, fq="pre")
-thsdk.print(daily, fields=["close", "volume"])
+print(daily)
 
 points = thsdk.intraday_data("USHA600519")
-thsdk.print(points)
+print(points)
 
 snapshots = thsdk.quote_snapshots(["USHA600519", "USZA300033"])
-thsdk.print(snapshots)
+print(snapshots)
 ```
 
 证券标识使用四位市场前缀加短代码，例如沪市 A 股 `USHA600519`、深市 A 股 `USZA300033` 和美股 `UNQQAAPL`。拿到名称或短代码时，可以先调用 `search_symbols()` 或 `complete_ths_code()`。
@@ -68,22 +59,36 @@ stock_pool = thsdk.wencai_nlp("市盈率小于 20，净利润增长率大于 20%
 members = thsdk.block_constituents("沪深300", count=20)
 flash_news = thsdk.news(page=1, page_size=20)
 
-thsdk.print(stock_pool)
-thsdk.print(members)
-thsdk.print(flash_news)
+print(stock_pool)
+print(members)
+print(flash_news)
 ```
 
 ### pandas 表格
 
-`thsdk.print(result)` 在调用时将已取得的结果转换成 pandas 表格，并返回 `None`。K 线以 `time` 为索引，盘口按买卖方向和档位展开，问财指标显示为列。分页结果的总数等信息与明细分段显示。可以用 `fields` 选择显示列，用 `max_rows=None` 显示全部行。文本和数值沿用 Python `print` 的输出方式，也接受 `sep`、`end`、`file` 和 `flush`。
+行情查询无需安装 pandas。需要运行表格示例时，请单独安装 pandas。
+
+```bash
+python -m pip install pandas
+```
 
 ```python
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-daily = thsdk.get_price("USHA600519", count=20)
-thsdk.print(daily, fields=["close", "volume"], title="贵州茅台日 K 线")
+result = thsdk.get_price(
+    "USHA600519",
+    frequency="daily",
+    count=5,
+    fq="pre",
+)
+
+df = pd.DataFrame(result)
+print(df)
 ```
+
+`pd.DataFrame()` 可直接接收 K 线模型列表。对于分页结果，可以将记录列表（例如 `result.securities`）传给 `pd.DataFrame()`。需要时可以用 pandas 选择列或设置索引。
 
 ## API 总览
 
@@ -93,7 +98,7 @@ thsdk.print(daily, fields=["close", "volume"], title="贵州茅台日 K 线")
 | --- | ---: | --- |
 | `thsdk` | 4 | 认证、退出和方法清单 |
 | `thsdk` | 12 | 常用行情与资讯查询 |
-| `thsdk` | 2 | `print` 输出表格，`ths_time_to_datetime` 解码 THS 分时时间 |
+| `thsdk` | 1 | `ths_time_to_datetime` 解码 THS 分时时间 |
 | `thsdk` | 228 | 按功能分组的业务查询与自选写入 |
 | `thsdk` | 58 | 兼容原有接口名称的顶层函数 |
 
@@ -154,9 +159,9 @@ thsdk.print(daily, fields=["close", "volume"], title="贵州茅台日 K 线")
 ```python
 import thsdk
 
-thsdk.print(thsdk.ths_time_to_datetime(132928094).isoformat())
+print(thsdk.ths_time_to_datetime(132928094).isoformat())
 # 2026-12-10T09:30:00+08:00
-thsdk.print(thsdk.ths_time_to_datetime(132926046, source_timezone="America/New_York").isoformat())
+print(thsdk.ths_time_to_datetime(132926046, source_timezone="America/New_York").isoformat())
 # 2026-12-09T22:30:00+08:00
 ```
 

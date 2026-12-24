@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.option_quotes("USHJ510050", limit=5))
+result = thsdk.option_quotes("USHJ510050", limit=5)
+print(pd.DataFrame(result))

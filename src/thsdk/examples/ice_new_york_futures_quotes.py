@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.ice_new_york_futures_quotes(limit=5))
+result = thsdk.ice_new_york_futures_quotes(limit=5)
+print(pd.DataFrame(result))

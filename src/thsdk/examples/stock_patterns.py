@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.stock_patterns())
+result = thsdk.stock_patterns()
+print(pd.DataFrame(result))

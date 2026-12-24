@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.europe_africa_middle_east_index_quotes(limit=5))
+result = thsdk.europe_africa_middle_east_index_quotes(limit=5)
+print(pd.DataFrame(result))

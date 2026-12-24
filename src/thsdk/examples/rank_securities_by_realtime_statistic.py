@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.rank_securities_by_realtime_statistic(
@@ -8,4 +9,4 @@ result = thsdk.rank_securities_by_realtime_statistic(
     sort_begin=0,
     sort_count=10,
 )
-thsdk.print(result)
+print(pd.DataFrame(result.rows if result is not None else None))

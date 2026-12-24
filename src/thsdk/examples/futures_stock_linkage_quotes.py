@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.futures_stock_linkage_quotes(limit=5))
+result = thsdk.futures_stock_linkage_quotes(limit=5)
+print(pd.DataFrame(result))

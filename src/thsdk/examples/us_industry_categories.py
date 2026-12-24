@@ -1,3 +1,5 @@
 import thsdk
+import pandas as pd
 
-thsdk.print(thsdk.us_industry_categories())
+result = thsdk.us_industry_categories()
+print(pd.DataFrame(result))

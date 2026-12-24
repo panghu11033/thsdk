@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_news_flash_items(
@@ -6,4 +7,6 @@ result = thsdk.list_news_flash_items(
     page=1,
     page_size=10,
 )
-thsdk.print(result)
+if result is not None:
+    print("快讯总数", result.total)
+print(pd.DataFrame(result.items if result is not None else None))

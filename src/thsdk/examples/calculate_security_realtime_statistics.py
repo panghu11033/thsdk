@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.calculate_security_realtime_statistics(
@@ -8,4 +9,4 @@ result = thsdk.calculate_security_realtime_statistics(
         thsdk.RealtimeStatsMetric.LIMIT_UP_TYPE,
     ],
 )
-thsdk.print(result)
+print(pd.DataFrame(result.rows if result is not None else None))

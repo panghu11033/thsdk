@@ -1,3 +1,5 @@
+from pprint import pprint
+
 import thsdk
 
 thsdk.auth()
@@ -17,4 +19,4 @@ result = thsdk.rank_block_securities_by_wencai_field(
     limit=10,
     sort_order="D",
 )
-thsdk.print(result)
+pprint(result.to_dict() if result is not None else None)

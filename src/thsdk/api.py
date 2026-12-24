@@ -171,9 +171,9 @@ def get_price(
     fq: str | None = "pre",
     count: int | None = None,
 ) -> list[models.KLine] | None:
-    """查询一只证券的完整 K 线。打印时可用 thsdk.print 的 fields 参数选列。"""
+    """查询一只证券的完整 K 线。"""
     if fields is not None:
-        raise TypeError("请使用 thsdk.print(result, fields=...) 选择显示列")
+        raise TypeError("get_price 返回完整 K 线。请在查询后选择所需字段")
     period = _PERIODS.get(str(frequency).lower())
     if period is None:
         raise ValueError(f"不支持的 frequency: {frequency}")

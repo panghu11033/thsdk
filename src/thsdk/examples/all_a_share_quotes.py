@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.all_a_share_quotes(limit=5))
+result = thsdk.all_a_share_quotes(limit=5)
+print(pd.DataFrame(result))

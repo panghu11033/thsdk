@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_security_news_events(
@@ -9,4 +10,4 @@ result = thsdk.list_security_news_events(
         "end": "2026-09-02T23:59:59+08:00",
     },
 )
-thsdk.print(result)
+print(pd.DataFrame(result.items if result is not None else None))

@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.enterprise_bond_quotes(limit=5))
+result = thsdk.enterprise_bond_quotes(limit=5)
+print(pd.DataFrame(result))

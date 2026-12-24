@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.china_us_linkage_quotes_by_code(["UNQSAAPL"]))
+result = thsdk.china_us_linkage_quotes_by_code(["UNQSAAPL"])
+print(pd.DataFrame(result))

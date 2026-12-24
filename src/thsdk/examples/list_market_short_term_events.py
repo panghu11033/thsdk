@@ -1,4 +1,5 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
 result = thsdk.list_market_short_term_events(
@@ -7,4 +8,4 @@ result = thsdk.list_market_short_term_events(
     securities=["USHA600519"],
     max_count=10,
 )
-thsdk.print(result)
+print(pd.DataFrame(result))

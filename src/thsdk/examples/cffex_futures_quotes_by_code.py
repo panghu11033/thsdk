@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.cffex_futures_quotes_by_code(["UIFFIC9999"]))
+result = thsdk.cffex_futures_quotes_by_code(["UIFFIC9999"])
+print(pd.DataFrame(result))

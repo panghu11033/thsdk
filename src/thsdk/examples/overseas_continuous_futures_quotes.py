@@ -1,4 +1,6 @@
 import thsdk
+import pandas as pd
 
 thsdk.auth()
-thsdk.print(thsdk.overseas_continuous_futures_quotes(limit=5))
+result = thsdk.overseas_continuous_futures_quotes(limit=5)
+print(pd.DataFrame(result))
