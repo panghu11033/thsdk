@@ -3,9 +3,9 @@
 <desc id="chart-desc">前复权日线蜡烛图，包含成交量、五日均线和二十日均线。</desc>
 <rect width="1200" height="720" rx="12" fill="#10161d"/>
 <text x="30.0" y="44.0" font-size="25" font-weight="700" text-anchor="start" fill="#f2f5f8">同花顺 · USZA300033</text>
-<text x="31.0" y="72.0" font-size="15" font-weight="400" text-anchor="start" fill="#8491a0">近 100 个交易日日 K 线 · 前复权 · 截至 2026-12-23</text>
-<text x="1172.0" y="42.0" font-size="19" font-weight="700" text-anchor="end" fill="#21b889">收盘 193.55</text>
-<text x="1172.0" y="70.0" font-size="14" font-weight="400" text-anchor="end" fill="#21b889">日涨跌 -1.65 (-0.85%)</text>
+<text x="31.0" y="72.0" font-size="15" font-weight="400" text-anchor="start" fill="#8491a0">近 100 个交易日日 K 线 · 前复权 · 截至 2026-12-24</text>
+<text x="1172.0" y="42.0" font-size="19" font-weight="700" text-anchor="end" fill="#f05268">收盘 195.00</text>
+<text x="1172.0" y="70.0" font-size="14" font-weight="400" text-anchor="end" fill="#f05268">日涨跌 +1.45 (+0.75%)</text>
 <line x1="86" y1="500.0" x2="1172" y2="500.0" stroke="#2b3440" stroke-width="1"/>
 <text x="74.0" y="504.0" font-size="12" font-weight="400" text-anchor="end" fill="#8491a0">180.00</text>
 <line x1="86" y1="402.0" x2="1172" y2="402.0" stroke="#2b3440" stroke-width="1"/>
@@ -18,528 +18,528 @@
 <text x="74.0" y="112.0" font-size="12" font-weight="400" text-anchor="end" fill="#8491a0">260.00</text>
 <line x1="86" y1="548" x2="1172" y2="548" stroke="#2b3440" stroke-width="1"/>
 <text x="86.0" y="539.0" font-size="12" font-weight="400" text-anchor="start" fill="#8491a0">成交量</text>
-<g><title>2026-07-29 开 212.84 · 高 228.30 · 低 204.90 · 收 223.80 · 量 1.97383e+07</title>
-<line x1="91.43" y1="263.33" x2="91.43" y2="377.99" stroke="#f05268" stroke-width="1.3"/>
-<rect x="87.95" y="285.38" width="6.95" height="53.70" fill="#f05268"/>
-<rect x="87.95" y="576.66" width="6.95" height="65.34" fill="#f05268" opacity="0.72"/>
-</g>
 <g><title>2026-07-30 开 221.90 · 高 228.68 · 低 221.01 · 收 225.68 · 量 1.53986e+07</title>
-<line x1="102.29" y1="261.47" x2="102.29" y2="299.05" stroke="#f05268" stroke-width="1.3"/>
-<rect x="98.81" y="276.17" width="6.95" height="18.52" fill="#f05268"/>
-<rect x="98.81" y="591.03" width="6.95" height="50.97" fill="#f05268" opacity="0.72"/>
+<line x1="91.43" y1="261.47" x2="91.43" y2="299.05" stroke="#f05268" stroke-width="1.3"/>
+<rect x="87.95" y="276.17" width="6.95" height="18.52" fill="#f05268"/>
+<rect x="87.95" y="591.03" width="6.95" height="50.97" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-07-31 开 221.62 · 高 240.80 · 低 221.52 · 收 234.76 · 量 2.30393e+07</title>
-<line x1="113.15" y1="202.08" x2="113.15" y2="296.55" stroke="#f05268" stroke-width="1.3"/>
-<rect x="109.67" y="231.68" width="6.95" height="64.39" fill="#f05268"/>
-<rect x="109.67" y="565.74" width="6.95" height="76.26" fill="#f05268" opacity="0.72"/>
+<line x1="102.29" y1="202.08" x2="102.29" y2="296.55" stroke="#f05268" stroke-width="1.3"/>
+<rect x="98.81" y="231.68" width="6.95" height="64.39" fill="#f05268"/>
+<rect x="98.81" y="565.74" width="6.95" height="76.26" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-03 开 234.75 · 高 235.32 · 低 227.40 · 收 230.89 · 量 1.21503e+07</title>
-<line x1="124.01" y1="228.93" x2="124.01" y2="267.74" stroke="#21b889" stroke-width="1.3"/>
-<rect x="120.53" y="231.73" width="6.95" height="18.91" fill="#21b889"/>
-<rect x="120.53" y="601.78" width="6.95" height="40.22" fill="#21b889" opacity="0.72"/>
+<line x1="113.15" y1="228.93" x2="113.15" y2="267.74" stroke="#21b889" stroke-width="1.3"/>
+<rect x="109.67" y="231.73" width="6.95" height="18.91" fill="#21b889"/>
+<rect x="109.67" y="601.78" width="6.95" height="40.22" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-04 开 232.80 · 高 235.16 · 低 231.78 · 收 233.31 · 量 1.15218e+07</title>
-<line x1="134.87" y1="229.72" x2="134.87" y2="246.28" stroke="#f05268" stroke-width="1.3"/>
-<rect x="131.39" y="238.78" width="6.95" height="2.50" fill="#f05268"/>
-<rect x="131.39" y="603.86" width="6.95" height="38.14" fill="#f05268" opacity="0.72"/>
+<line x1="124.01" y1="229.72" x2="124.01" y2="246.28" stroke="#f05268" stroke-width="1.3"/>
+<rect x="120.53" y="238.78" width="6.95" height="2.50" fill="#f05268"/>
+<rect x="120.53" y="603.86" width="6.95" height="38.14" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-05 开 233.30 · 高 245.48 · 低 231.71 · 收 242.13 · 量 2.04152e+07</title>
-<line x1="145.73" y1="179.15" x2="145.73" y2="246.62" stroke="#f05268" stroke-width="1.3"/>
-<rect x="142.25" y="195.56" width="6.95" height="43.27" fill="#f05268"/>
-<rect x="142.25" y="574.42" width="6.95" height="67.58" fill="#f05268" opacity="0.72"/>
+<line x1="134.87" y1="179.15" x2="134.87" y2="246.62" stroke="#f05268" stroke-width="1.3"/>
+<rect x="131.39" y="195.56" width="6.95" height="43.27" fill="#f05268"/>
+<rect x="131.39" y="574.42" width="6.95" height="67.58" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-06 开 238.80 · 高 245.00 · 低 237.30 · 收 238.78 · 量 1.37928e+07</title>
-<line x1="156.59" y1="181.50" x2="156.59" y2="219.23" stroke="#21b889" stroke-width="1.3"/>
-<rect x="153.11" y="211.88" width="6.95" height="1.20" fill="#21b889"/>
-<rect x="153.11" y="596.34" width="6.95" height="45.66" fill="#21b889" opacity="0.72"/>
+<line x1="145.73" y1="181.50" x2="145.73" y2="219.23" stroke="#21b889" stroke-width="1.3"/>
+<rect x="142.25" y="211.88" width="6.95" height="1.20" fill="#21b889"/>
+<rect x="142.25" y="596.34" width="6.95" height="45.66" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-07 开 237.78 · 高 242.02 · 低 234.62 · 收 239.62 · 量 1.40599e+07</title>
-<line x1="167.45" y1="196.10" x2="167.45" y2="232.36" stroke="#f05268" stroke-width="1.3"/>
-<rect x="163.97" y="207.86" width="6.95" height="9.02" fill="#f05268"/>
-<rect x="163.97" y="595.46" width="6.95" height="46.54" fill="#f05268" opacity="0.72"/>
+<line x1="156.59" y1="196.10" x2="156.59" y2="232.36" stroke="#f05268" stroke-width="1.3"/>
+<rect x="153.11" y="207.86" width="6.95" height="9.02" fill="#f05268"/>
+<rect x="153.11" y="595.46" width="6.95" height="46.54" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-10 开 240.80 · 高 241.83 · 低 235.80 · 收 238.31 · 量 1.07316e+07</title>
-<line x1="178.31" y1="197.03" x2="178.31" y2="226.58" stroke="#21b889" stroke-width="1.3"/>
-<rect x="174.83" y="202.08" width="6.95" height="12.20" fill="#21b889"/>
-<rect x="174.83" y="606.48" width="6.95" height="35.52" fill="#21b889" opacity="0.72"/>
+<line x1="167.45" y1="197.03" x2="167.45" y2="226.58" stroke="#21b889" stroke-width="1.3"/>
+<rect x="163.97" y="202.08" width="6.95" height="12.20" fill="#21b889"/>
+<rect x="163.97" y="606.48" width="6.95" height="35.52" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-11 开 237.60 · 高 241.71 · 低 234.90 · 收 235.79 · 量 1.15121e+07</title>
-<line x1="189.17" y1="197.62" x2="189.17" y2="230.99" stroke="#21b889" stroke-width="1.3"/>
-<rect x="185.69" y="217.76" width="6.95" height="8.87" fill="#21b889"/>
-<rect x="185.69" y="603.89" width="6.95" height="38.11" fill="#21b889" opacity="0.72"/>
+<line x1="178.31" y1="197.62" x2="178.31" y2="230.99" stroke="#21b889" stroke-width="1.3"/>
+<rect x="174.83" y="217.76" width="6.95" height="8.87" fill="#21b889"/>
+<rect x="174.83" y="603.89" width="6.95" height="38.11" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-12 开 234.71 · 高 236.07 · 低 232.00 · 收 233.80 · 量 1.23609e+07</title>
-<line x1="200.03" y1="225.26" x2="200.03" y2="245.20" stroke="#21b889" stroke-width="1.3"/>
-<rect x="196.55" y="231.92" width="6.95" height="4.46" fill="#21b889"/>
-<rect x="196.55" y="601.08" width="6.95" height="40.92" fill="#21b889" opacity="0.72"/>
+<line x1="189.17" y1="225.26" x2="189.17" y2="245.20" stroke="#21b889" stroke-width="1.3"/>
+<rect x="185.69" y="231.92" width="6.95" height="4.46" fill="#21b889"/>
+<rect x="185.69" y="601.08" width="6.95" height="40.92" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-13 开 233.78 · 高 241.39 · 低 231.60 · 收 231.71 · 量 1.50799e+07</title>
-<line x1="210.89" y1="199.19" x2="210.89" y2="247.16" stroke="#21b889" stroke-width="1.3"/>
-<rect x="207.41" y="236.48" width="6.95" height="10.14" fill="#21b889"/>
-<rect x="207.41" y="592.08" width="6.95" height="49.92" fill="#21b889" opacity="0.72"/>
+<line x1="200.03" y1="199.19" x2="200.03" y2="247.16" stroke="#21b889" stroke-width="1.3"/>
+<rect x="196.55" y="236.48" width="6.95" height="10.14" fill="#21b889"/>
+<rect x="196.55" y="592.08" width="6.95" height="49.92" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-14 开 231.80 · 高 234.14 · 低 228.67 · 收 230.06 · 量 1.02963e+07</title>
-<line x1="221.75" y1="234.71" x2="221.75" y2="261.52" stroke="#21b889" stroke-width="1.3"/>
-<rect x="218.27" y="246.18" width="6.95" height="8.53" fill="#21b889"/>
-<rect x="218.27" y="607.92" width="6.95" height="34.08" fill="#21b889" opacity="0.72"/>
+<line x1="210.89" y1="234.71" x2="210.89" y2="261.52" stroke="#21b889" stroke-width="1.3"/>
+<rect x="207.41" y="246.18" width="6.95" height="8.53" fill="#21b889"/>
+<rect x="207.41" y="607.92" width="6.95" height="34.08" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-17 开 228.91 · 高 235.93 · 低 226.92 · 收 235.80 · 量 1.29489e+07</title>
-<line x1="232.61" y1="225.94" x2="232.61" y2="270.09" stroke="#f05268" stroke-width="1.3"/>
-<rect x="229.13" y="226.58" width="6.95" height="33.76" fill="#f05268"/>
-<rect x="229.13" y="599.14" width="6.95" height="42.86" fill="#f05268" opacity="0.72"/>
+<line x1="221.75" y1="225.94" x2="221.75" y2="270.09" stroke="#f05268" stroke-width="1.3"/>
+<rect x="218.27" y="226.58" width="6.95" height="33.76" fill="#f05268"/>
+<rect x="218.27" y="599.14" width="6.95" height="42.86" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-18 开 234.58 · 高 235.25 · 低 227.87 · 收 231.70 · 量 1.19781e+07</title>
-<line x1="243.47" y1="229.27" x2="243.47" y2="265.44" stroke="#21b889" stroke-width="1.3"/>
-<rect x="239.99" y="232.56" width="6.95" height="14.11" fill="#21b889"/>
-<rect x="239.99" y="602.35" width="6.95" height="39.65" fill="#21b889" opacity="0.72"/>
+<line x1="232.61" y1="229.27" x2="232.61" y2="265.44" stroke="#21b889" stroke-width="1.3"/>
+<rect x="229.13" y="232.56" width="6.95" height="14.11" fill="#21b889"/>
+<rect x="229.13" y="602.35" width="6.95" height="39.65" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-19 开 228.80 · 高 230.79 · 低 222.10 · 收 222.80 · 量 1.17044e+07</title>
-<line x1="254.33" y1="251.13" x2="254.33" y2="293.71" stroke="#21b889" stroke-width="1.3"/>
-<rect x="250.85" y="260.88" width="6.95" height="29.40" fill="#21b889"/>
-<rect x="250.85" y="603.26" width="6.95" height="38.74" fill="#21b889" opacity="0.72"/>
+<line x1="243.47" y1="251.13" x2="243.47" y2="293.71" stroke="#21b889" stroke-width="1.3"/>
+<rect x="239.99" y="260.88" width="6.95" height="29.40" fill="#21b889"/>
+<rect x="239.99" y="603.26" width="6.95" height="38.74" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-20 开 223.72 · 高 224.72 · 低 218.13 · 收 220.02 · 量 9.62465e+06</title>
-<line x1="265.19" y1="280.87" x2="265.19" y2="313.16" stroke="#21b889" stroke-width="1.3"/>
-<rect x="261.71" y="285.77" width="6.95" height="18.13" fill="#21b889"/>
-<rect x="261.71" y="610.14" width="6.95" height="31.86" fill="#21b889" opacity="0.72"/>
+<line x1="254.33" y1="280.87" x2="254.33" y2="313.16" stroke="#21b889" stroke-width="1.3"/>
+<rect x="250.85" y="285.77" width="6.95" height="18.13" fill="#21b889"/>
+<rect x="250.85" y="610.14" width="6.95" height="31.86" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-21 开 218.80 · 高 223.57 · 低 217.81 · 收 221.93 · 量 8.80136e+06</title>
-<line x1="276.05" y1="286.51" x2="276.05" y2="314.73" stroke="#f05268" stroke-width="1.3"/>
-<rect x="272.57" y="294.54" width="6.95" height="15.34" fill="#f05268"/>
-<rect x="272.57" y="612.87" width="6.95" height="29.13" fill="#f05268" opacity="0.72"/>
+<line x1="265.19" y1="286.51" x2="265.19" y2="314.73" stroke="#f05268" stroke-width="1.3"/>
+<rect x="261.71" y="294.54" width="6.95" height="15.34" fill="#f05268"/>
+<rect x="261.71" y="612.87" width="6.95" height="29.13" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-24 开 221.94 · 高 224.30 · 低 214.53 · 收 216.52 · 量 1.18121e+07</title>
-<line x1="286.91" y1="282.93" x2="286.91" y2="330.80" stroke="#21b889" stroke-width="1.3"/>
-<rect x="283.43" y="294.49" width="6.95" height="26.56" fill="#21b889"/>
-<rect x="283.43" y="602.90" width="6.95" height="39.10" fill="#21b889" opacity="0.72"/>
+<line x1="276.05" y1="282.93" x2="276.05" y2="330.80" stroke="#21b889" stroke-width="1.3"/>
+<rect x="272.57" y="294.49" width="6.95" height="26.56" fill="#21b889"/>
+<rect x="272.57" y="602.90" width="6.95" height="39.10" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-25 开 216.52 · 高 217.12 · 低 212.62 · 收 215.28 · 量 7.59245e+06</title>
-<line x1="297.77" y1="318.11" x2="297.77" y2="340.16" stroke="#21b889" stroke-width="1.3"/>
-<rect x="294.29" y="321.05" width="6.95" height="6.08" fill="#21b889"/>
-<rect x="294.29" y="616.87" width="6.95" height="25.13" fill="#21b889" opacity="0.72"/>
+<line x1="286.91" y1="318.11" x2="286.91" y2="340.16" stroke="#21b889" stroke-width="1.3"/>
+<rect x="283.43" y="321.05" width="6.95" height="6.08" fill="#21b889"/>
+<rect x="283.43" y="616.87" width="6.95" height="25.13" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-26 开 215.31 · 高 231.30 · 低 213.90 · 收 222.89 · 量 2.21154e+07</title>
-<line x1="308.63" y1="248.63" x2="308.63" y2="333.89" stroke="#f05268" stroke-width="1.3"/>
-<rect x="305.15" y="289.84" width="6.95" height="37.14" fill="#f05268"/>
-<rect x="305.15" y="568.79" width="6.95" height="73.21" fill="#f05268" opacity="0.72"/>
+<line x1="297.77" y1="248.63" x2="297.77" y2="333.89" stroke="#f05268" stroke-width="1.3"/>
+<rect x="294.29" y="289.84" width="6.95" height="37.14" fill="#f05268"/>
+<rect x="294.29" y="568.79" width="6.95" height="73.21" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-27 开 222.80 · 高 233.79 · 低 220.17 · 收 233.02 · 量 2.22265e+07</title>
-<line x1="319.49" y1="236.43" x2="319.49" y2="303.17" stroke="#f05268" stroke-width="1.3"/>
-<rect x="316.01" y="240.20" width="6.95" height="50.08" fill="#f05268"/>
-<rect x="316.01" y="568.43" width="6.95" height="73.57" fill="#f05268" opacity="0.72"/>
+<line x1="308.63" y1="236.43" x2="308.63" y2="303.17" stroke="#f05268" stroke-width="1.3"/>
+<rect x="305.15" y="240.20" width="6.95" height="50.08" fill="#f05268"/>
+<rect x="305.15" y="568.43" width="6.95" height="73.57" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-08-28 开 230.90 · 高 235.13 · 低 229.70 · 收 230.30 · 量 1.34461e+07</title>
-<line x1="330.35" y1="229.86" x2="330.35" y2="256.47" stroke="#21b889" stroke-width="1.3"/>
-<rect x="326.87" y="250.59" width="6.95" height="2.94" fill="#21b889"/>
-<rect x="326.87" y="597.49" width="6.95" height="44.51" fill="#21b889" opacity="0.72"/>
+<line x1="319.49" y1="229.86" x2="319.49" y2="256.47" stroke="#21b889" stroke-width="1.3"/>
+<rect x="316.01" y="250.59" width="6.95" height="2.94" fill="#21b889"/>
+<rect x="316.01" y="597.49" width="6.95" height="44.51" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-08-31 开 229.69 · 高 230.25 · 低 222.02 · 收 229.00 · 量 1.35389e+07</title>
-<line x1="341.21" y1="253.77" x2="341.21" y2="294.10" stroke="#21b889" stroke-width="1.3"/>
-<rect x="337.73" y="256.52" width="6.95" height="3.38" fill="#21b889"/>
-<rect x="337.73" y="597.18" width="6.95" height="44.82" fill="#21b889" opacity="0.72"/>
+<line x1="330.35" y1="253.77" x2="330.35" y2="294.10" stroke="#21b889" stroke-width="1.3"/>
+<rect x="326.87" y="256.52" width="6.95" height="3.38" fill="#21b889"/>
+<rect x="326.87" y="597.18" width="6.95" height="44.82" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-01 开 227.80 · 高 233.65 · 低 225.81 · 收 226.83 · 量 1.34099e+07</title>
-<line x1="352.07" y1="237.12" x2="352.07" y2="275.53" stroke="#21b889" stroke-width="1.3"/>
-<rect x="348.59" y="265.78" width="6.95" height="4.75" fill="#21b889"/>
-<rect x="348.59" y="597.61" width="6.95" height="44.39" fill="#21b889" opacity="0.72"/>
+<line x1="341.21" y1="237.12" x2="341.21" y2="275.53" stroke="#21b889" stroke-width="1.3"/>
+<rect x="337.73" y="265.78" width="6.95" height="4.75" fill="#21b889"/>
+<rect x="337.73" y="597.61" width="6.95" height="44.39" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-02 开 224.80 · 高 225.00 · 低 216.88 · 收 216.96 · 量 1.3974e+07</title>
-<line x1="362.93" y1="279.50" x2="362.93" y2="319.29" stroke="#21b889" stroke-width="1.3"/>
-<rect x="359.45" y="280.48" width="6.95" height="38.42" fill="#21b889"/>
-<rect x="359.45" y="595.74" width="6.95" height="46.26" fill="#21b889" opacity="0.72"/>
+<line x1="352.07" y1="279.50" x2="352.07" y2="319.29" stroke="#21b889" stroke-width="1.3"/>
+<rect x="348.59" y="280.48" width="6.95" height="38.42" fill="#21b889"/>
+<rect x="348.59" y="595.74" width="6.95" height="46.26" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-03 开 218.60 · 高 224.78 · 低 217.60 · 收 219.30 · 量 1.08152e+07</title>
-<line x1="373.79" y1="280.58" x2="373.79" y2="315.76" stroke="#f05268" stroke-width="1.3"/>
-<rect x="370.31" y="307.43" width="6.95" height="3.43" fill="#f05268"/>
-<rect x="370.31" y="606.20" width="6.95" height="35.80" fill="#f05268" opacity="0.72"/>
+<line x1="362.93" y1="280.58" x2="362.93" y2="315.76" stroke="#f05268" stroke-width="1.3"/>
+<rect x="359.45" y="307.43" width="6.95" height="3.43" fill="#f05268"/>
+<rect x="359.45" y="606.20" width="6.95" height="35.80" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-04 开 219.60 · 高 228.60 · 低 219.60 · 收 221.80 · 量 1.56336e+07</title>
-<line x1="384.65" y1="261.86" x2="384.65" y2="305.96" stroke="#f05268" stroke-width="1.3"/>
-<rect x="381.17" y="295.18" width="6.95" height="10.78" fill="#f05268"/>
-<rect x="381.17" y="590.25" width="6.95" height="51.75" fill="#f05268" opacity="0.72"/>
+<line x1="373.79" y1="261.86" x2="373.79" y2="305.96" stroke="#f05268" stroke-width="1.3"/>
+<rect x="370.31" y="295.18" width="6.95" height="10.78" fill="#f05268"/>
+<rect x="370.31" y="590.25" width="6.95" height="51.75" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-07 开 221.81 · 高 222.78 · 低 215.41 · 收 216.71 · 量 1.27348e+07</title>
-<line x1="395.51" y1="290.38" x2="395.51" y2="326.49" stroke="#21b889" stroke-width="1.3"/>
-<rect x="392.03" y="295.13" width="6.95" height="24.99" fill="#21b889"/>
-<rect x="392.03" y="599.85" width="6.95" height="42.15" fill="#21b889" opacity="0.72"/>
+<line x1="384.65" y1="290.38" x2="384.65" y2="326.49" stroke="#21b889" stroke-width="1.3"/>
+<rect x="381.17" y="295.13" width="6.95" height="24.99" fill="#21b889"/>
+<rect x="381.17" y="599.85" width="6.95" height="42.15" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-08 开 216.68 · 高 218.01 · 低 214.31 · 收 214.77 · 量 8.75076e+06</title>
-<line x1="406.37" y1="313.75" x2="406.37" y2="331.88" stroke="#21b889" stroke-width="1.3"/>
-<rect x="402.89" y="320.27" width="6.95" height="9.36" fill="#21b889"/>
-<rect x="402.89" y="613.03" width="6.95" height="28.97" fill="#21b889" opacity="0.72"/>
+<line x1="395.51" y1="313.75" x2="395.51" y2="331.88" stroke="#21b889" stroke-width="1.3"/>
+<rect x="392.03" y="320.27" width="6.95" height="9.36" fill="#21b889"/>
+<rect x="392.03" y="613.03" width="6.95" height="28.97" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-09 开 214.60 · 高 216.97 · 低 213.46 · 收 216.26 · 量 6.84443e+06</title>
-<line x1="417.23" y1="318.85" x2="417.23" y2="336.05" stroke="#f05268" stroke-width="1.3"/>
-<rect x="413.75" y="322.33" width="6.95" height="8.13" fill="#f05268"/>
-<rect x="413.75" y="619.34" width="6.95" height="22.66" fill="#f05268" opacity="0.72"/>
+<line x1="406.37" y1="318.85" x2="406.37" y2="336.05" stroke="#f05268" stroke-width="1.3"/>
+<rect x="402.89" y="322.33" width="6.95" height="8.13" fill="#f05268"/>
+<rect x="402.89" y="619.34" width="6.95" height="22.66" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-10 开 214.80 · 高 217.27 · 低 213.52 · 收 215.60 · 量 7.2621e+06</title>
-<line x1="428.09" y1="317.38" x2="428.09" y2="335.75" stroke="#f05268" stroke-width="1.3"/>
-<rect x="424.61" y="325.56" width="6.95" height="3.92" fill="#f05268"/>
-<rect x="424.61" y="617.96" width="6.95" height="24.04" fill="#f05268" opacity="0.72"/>
+<line x1="417.23" y1="317.38" x2="417.23" y2="335.75" stroke="#f05268" stroke-width="1.3"/>
+<rect x="413.75" y="325.56" width="6.95" height="3.92" fill="#f05268"/>
+<rect x="413.75" y="617.96" width="6.95" height="24.04" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-11 开 211.80 · 高 211.80 · 低 206.51 · 收 206.80 · 量 1.17434e+07</title>
-<line x1="438.95" y1="344.18" x2="438.95" y2="370.10" stroke="#21b889" stroke-width="1.3"/>
-<rect x="435.47" y="344.18" width="6.95" height="24.50" fill="#21b889"/>
-<rect x="435.47" y="603.13" width="6.95" height="38.87" fill="#21b889" opacity="0.72"/>
+<line x1="428.09" y1="344.18" x2="428.09" y2="370.10" stroke="#21b889" stroke-width="1.3"/>
+<rect x="424.61" y="344.18" width="6.95" height="24.50" fill="#21b889"/>
+<rect x="424.61" y="603.13" width="6.95" height="38.87" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-14 开 204.84 · 高 206.80 · 低 203.70 · 收 205.35 · 量 5.51154e+06</title>
-<line x1="449.81" y1="368.68" x2="449.81" y2="383.87" stroke="#f05268" stroke-width="1.3"/>
-<rect x="446.33" y="375.79" width="6.95" height="2.50" fill="#f05268"/>
-<rect x="446.33" y="623.76" width="6.95" height="18.24" fill="#f05268" opacity="0.72"/>
+<line x1="438.95" y1="368.68" x2="438.95" y2="383.87" stroke="#f05268" stroke-width="1.3"/>
+<rect x="435.47" y="375.79" width="6.95" height="2.50" fill="#f05268"/>
+<rect x="435.47" y="623.76" width="6.95" height="18.24" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-15 开 205.38 · 高 206.80 · 低 203.32 · 收 203.80 · 量 5.6279e+06</title>
-<line x1="460.67" y1="368.68" x2="460.67" y2="385.73" stroke="#21b889" stroke-width="1.3"/>
-<rect x="457.19" y="375.64" width="6.95" height="7.74" fill="#21b889"/>
-<rect x="457.19" y="623.37" width="6.95" height="18.63" fill="#21b889" opacity="0.72"/>
+<line x1="449.81" y1="368.68" x2="449.81" y2="385.73" stroke="#21b889" stroke-width="1.3"/>
+<rect x="446.33" y="375.64" width="6.95" height="7.74" fill="#21b889"/>
+<rect x="446.33" y="623.37" width="6.95" height="18.63" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-16 开 203.10 · 高 208.70 · 低 201.30 · 收 207.45 · 量 9.33038e+06</title>
-<line x1="471.53" y1="359.37" x2="471.53" y2="395.63" stroke="#f05268" stroke-width="1.3"/>
-<rect x="468.05" y="365.50" width="6.95" height="21.31" fill="#f05268"/>
-<rect x="468.05" y="611.11" width="6.95" height="30.89" fill="#f05268" opacity="0.72"/>
+<line x1="460.67" y1="359.37" x2="460.67" y2="395.63" stroke="#f05268" stroke-width="1.3"/>
+<rect x="457.19" y="365.50" width="6.95" height="21.31" fill="#f05268"/>
+<rect x="457.19" y="611.11" width="6.95" height="30.89" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-17 开 204.80 · 高 206.30 · 低 200.69 · 收 200.84 · 量 9.89579e+06</title>
-<line x1="482.39" y1="371.13" x2="482.39" y2="398.62" stroke="#21b889" stroke-width="1.3"/>
-<rect x="478.91" y="378.48" width="6.95" height="19.40" fill="#21b889"/>
-<rect x="478.91" y="609.24" width="6.95" height="32.76" fill="#21b889" opacity="0.72"/>
+<line x1="471.53" y1="371.13" x2="471.53" y2="398.62" stroke="#21b889" stroke-width="1.3"/>
+<rect x="468.05" y="378.48" width="6.95" height="19.40" fill="#21b889"/>
+<rect x="468.05" y="609.24" width="6.95" height="32.76" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-18 开 203.29 · 高 207.46 · 低 202.80 · 收 207.00 · 量 1.00502e+07</title>
-<line x1="493.25" y1="365.45" x2="493.25" y2="388.28" stroke="#f05268" stroke-width="1.3"/>
-<rect x="489.77" y="367.70" width="6.95" height="18.18" fill="#f05268"/>
-<rect x="489.77" y="608.73" width="6.95" height="33.27" fill="#f05268" opacity="0.72"/>
+<line x1="482.39" y1="365.45" x2="482.39" y2="388.28" stroke="#f05268" stroke-width="1.3"/>
+<rect x="478.91" y="367.70" width="6.95" height="18.18" fill="#f05268"/>
+<rect x="478.91" y="608.73" width="6.95" height="33.27" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-21 开 206.80 · 高 211.10 · 低 205.93 · 收 210.46 · 量 9.6812e+06</title>
-<line x1="504.11" y1="347.61" x2="504.11" y2="372.94" stroke="#f05268" stroke-width="1.3"/>
-<rect x="500.63" y="350.75" width="6.95" height="17.93" fill="#f05268"/>
-<rect x="500.63" y="609.95" width="6.95" height="32.05" fill="#f05268" opacity="0.72"/>
+<line x1="493.25" y1="347.61" x2="493.25" y2="372.94" stroke="#f05268" stroke-width="1.3"/>
+<rect x="489.77" y="350.75" width="6.95" height="17.93" fill="#f05268"/>
+<rect x="489.77" y="609.95" width="6.95" height="32.05" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-22 开 212.35 · 高 212.94 · 低 209.30 · 收 210.17 · 量 8.74176e+06</title>
-<line x1="514.97" y1="338.59" x2="514.97" y2="356.43" stroke="#21b889" stroke-width="1.3"/>
-<rect x="511.49" y="341.49" width="6.95" height="10.68" fill="#21b889"/>
-<rect x="511.49" y="613.06" width="6.95" height="28.94" fill="#21b889" opacity="0.72"/>
+<line x1="504.11" y1="338.59" x2="504.11" y2="356.43" stroke="#21b889" stroke-width="1.3"/>
+<rect x="500.63" y="341.49" width="6.95" height="10.68" fill="#21b889"/>
+<rect x="500.63" y="613.06" width="6.95" height="28.94" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-23 开 211.00 · 高 211.63 · 低 207.80 · 收 208.64 · 量 5.2012e+06</title>
-<line x1="525.83" y1="345.01" x2="525.83" y2="363.78" stroke="#21b889" stroke-width="1.3"/>
-<rect x="522.35" y="348.10" width="6.95" height="11.56" fill="#21b889"/>
-<rect x="522.35" y="624.78" width="6.95" height="17.22" fill="#21b889" opacity="0.72"/>
+<line x1="514.97" y1="345.01" x2="514.97" y2="363.78" stroke="#21b889" stroke-width="1.3"/>
+<rect x="511.49" y="348.10" width="6.95" height="11.56" fill="#21b889"/>
+<rect x="511.49" y="624.78" width="6.95" height="17.22" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-24 开 207.50 · 高 208.50 · 低 203.90 · 收 204.10 · 量 5.78286e+06</title>
-<line x1="536.69" y1="360.35" x2="536.69" y2="382.89" stroke="#21b889" stroke-width="1.3"/>
-<rect x="533.21" y="365.25" width="6.95" height="16.66" fill="#21b889"/>
-<rect x="533.21" y="622.86" width="6.95" height="19.14" fill="#21b889" opacity="0.72"/>
+<line x1="525.83" y1="360.35" x2="525.83" y2="382.89" stroke="#21b889" stroke-width="1.3"/>
+<rect x="522.35" y="365.25" width="6.95" height="16.66" fill="#21b889"/>
+<rect x="522.35" y="622.86" width="6.95" height="19.14" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-28 开 204.10 · 高 204.80 · 低 197.97 · 收 198.05 · 量 7.0018e+06</title>
-<line x1="547.55" y1="378.48" x2="547.55" y2="411.95" stroke="#21b889" stroke-width="1.3"/>
-<rect x="544.07" y="381.91" width="6.95" height="29.64" fill="#21b889"/>
-<rect x="544.07" y="618.82" width="6.95" height="23.18" fill="#21b889" opacity="0.72"/>
+<line x1="536.69" y1="378.48" x2="536.69" y2="411.95" stroke="#21b889" stroke-width="1.3"/>
+<rect x="533.21" y="381.91" width="6.95" height="29.64" fill="#21b889"/>
+<rect x="533.21" y="618.82" width="6.95" height="23.18" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-09-29 开 199.01 · 高 200.99 · 低 198.50 · 收 199.71 · 量 5.0467e+06</title>
-<line x1="558.41" y1="397.15" x2="558.41" y2="409.35" stroke="#f05268" stroke-width="1.3"/>
-<rect x="554.93" y="403.42" width="6.95" height="3.43" fill="#f05268"/>
-<rect x="554.93" y="625.29" width="6.95" height="16.71" fill="#f05268" opacity="0.72"/>
+<line x1="547.55" y1="397.15" x2="547.55" y2="409.35" stroke="#f05268" stroke-width="1.3"/>
+<rect x="544.07" y="403.42" width="6.95" height="3.43" fill="#f05268"/>
+<rect x="544.07" y="625.29" width="6.95" height="16.71" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-09-30 开 199.90 · 高 200.50 · 低 196.37 · 收 197.06 · 量 5.50887e+06</title>
-<line x1="569.27" y1="399.55" x2="569.27" y2="419.79" stroke="#21b889" stroke-width="1.3"/>
-<rect x="565.79" y="402.49" width="6.95" height="13.92" fill="#21b889"/>
-<rect x="565.79" y="623.76" width="6.95" height="18.24" fill="#21b889" opacity="0.72"/>
+<line x1="558.41" y1="399.55" x2="558.41" y2="419.79" stroke="#21b889" stroke-width="1.3"/>
+<rect x="554.93" y="402.49" width="6.95" height="13.92" fill="#21b889"/>
+<rect x="554.93" y="623.76" width="6.95" height="18.24" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-08 开 196.00 · 高 198.85 · 低 190.02 · 收 191.30 · 量 6.56319e+06</title>
-<line x1="580.13" y1="407.64" x2="580.13" y2="450.90" stroke="#21b889" stroke-width="1.3"/>
-<rect x="576.65" y="421.60" width="6.95" height="23.03" fill="#21b889"/>
-<rect x="576.65" y="620.27" width="6.95" height="21.73" fill="#21b889" opacity="0.72"/>
+<line x1="569.27" y1="407.64" x2="569.27" y2="450.90" stroke="#21b889" stroke-width="1.3"/>
+<rect x="565.79" y="421.60" width="6.95" height="23.03" fill="#21b889"/>
+<rect x="565.79" y="620.27" width="6.95" height="21.73" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-09 开 191.35 · 高 201.95 · 低 185.01 · 收 200.43 · 量 1.32112e+07</title>
-<line x1="590.99" y1="392.45" x2="590.99" y2="475.45" stroke="#f05268" stroke-width="1.3"/>
-<rect x="587.51" y="399.89" width="6.95" height="44.49" fill="#f05268"/>
-<rect x="587.51" y="598.27" width="6.95" height="43.73" fill="#f05268" opacity="0.72"/>
+<line x1="580.13" y1="392.45" x2="580.13" y2="475.45" stroke="#f05268" stroke-width="1.3"/>
+<rect x="576.65" y="399.89" width="6.95" height="44.49" fill="#f05268"/>
+<rect x="576.65" y="598.27" width="6.95" height="43.73" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-12 开 199.00 · 高 201.87 · 低 198.00 · 收 199.61 · 量 5.88378e+06</title>
-<line x1="601.85" y1="392.84" x2="601.85" y2="411.80" stroke="#f05268" stroke-width="1.3"/>
-<rect x="598.37" y="403.91" width="6.95" height="2.99" fill="#f05268"/>
-<rect x="598.37" y="622.52" width="6.95" height="19.48" fill="#f05268" opacity="0.72"/>
+<line x1="590.99" y1="392.84" x2="590.99" y2="411.80" stroke="#f05268" stroke-width="1.3"/>
+<rect x="587.51" y="403.91" width="6.95" height="2.99" fill="#f05268"/>
+<rect x="587.51" y="622.52" width="6.95" height="19.48" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-13 开 197.00 · 高 205.50 · 低 196.69 · 收 201.32 · 量 9.82353e+06</title>
-<line x1="612.71" y1="375.05" x2="612.71" y2="418.22" stroke="#f05268" stroke-width="1.3"/>
-<rect x="609.23" y="395.53" width="6.95" height="21.17" fill="#f05268"/>
-<rect x="609.23" y="609.48" width="6.95" height="32.52" fill="#f05268" opacity="0.72"/>
+<line x1="601.85" y1="375.05" x2="601.85" y2="418.22" stroke="#f05268" stroke-width="1.3"/>
+<rect x="598.37" y="395.53" width="6.95" height="21.17" fill="#f05268"/>
+<rect x="598.37" y="609.48" width="6.95" height="32.52" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-14 开 200.00 · 高 201.98 · 低 198.77 · 收 199.20 · 量 5.56258e+06</title>
-<line x1="623.57" y1="392.30" x2="623.57" y2="408.03" stroke="#21b889" stroke-width="1.3"/>
-<rect x="620.09" y="402.00" width="6.95" height="3.92" fill="#21b889"/>
-<rect x="620.09" y="623.59" width="6.95" height="18.41" fill="#21b889" opacity="0.72"/>
+<line x1="612.71" y1="392.30" x2="612.71" y2="408.03" stroke="#21b889" stroke-width="1.3"/>
+<rect x="609.23" y="402.00" width="6.95" height="3.92" fill="#21b889"/>
+<rect x="609.23" y="623.59" width="6.95" height="18.41" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-15 开 194.00 · 高 205.00 · 低 193.66 · 收 201.45 · 量 1.10331e+07</title>
-<line x1="634.43" y1="377.50" x2="634.43" y2="433.07" stroke="#f05268" stroke-width="1.3"/>
-<rect x="630.95" y="394.90" width="6.95" height="36.50" fill="#f05268"/>
-<rect x="630.95" y="605.48" width="6.95" height="36.52" fill="#f05268" opacity="0.72"/>
+<line x1="623.57" y1="377.50" x2="623.57" y2="433.07" stroke="#f05268" stroke-width="1.3"/>
+<rect x="620.09" y="394.90" width="6.95" height="36.50" fill="#f05268"/>
+<rect x="620.09" y="605.48" width="6.95" height="36.52" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-16 开 202.00 · 高 205.50 · 低 200.08 · 收 202.37 · 量 9.42876e+06</title>
-<line x1="645.29" y1="375.05" x2="645.29" y2="401.61" stroke="#f05268" stroke-width="1.3"/>
-<rect x="641.81" y="390.39" width="6.95" height="1.81" fill="#f05268"/>
-<rect x="641.81" y="610.79" width="6.95" height="31.21" fill="#f05268" opacity="0.72"/>
+<line x1="634.43" y1="375.05" x2="634.43" y2="401.61" stroke="#f05268" stroke-width="1.3"/>
+<rect x="630.95" y="390.39" width="6.95" height="1.81" fill="#f05268"/>
+<rect x="630.95" y="610.79" width="6.95" height="31.21" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-19 开 202.20 · 高 205.14 · 低 200.11 · 收 202.01 · 量 7.61636e+06</title>
-<line x1="656.15" y1="376.81" x2="656.15" y2="401.46" stroke="#21b889" stroke-width="1.3"/>
-<rect x="652.67" y="391.22" width="6.95" height="1.20" fill="#21b889"/>
-<rect x="652.67" y="616.79" width="6.95" height="25.21" fill="#21b889" opacity="0.72"/>
+<line x1="645.29" y1="376.81" x2="645.29" y2="401.46" stroke="#21b889" stroke-width="1.3"/>
+<rect x="641.81" y="391.22" width="6.95" height="1.20" fill="#21b889"/>
+<rect x="641.81" y="616.79" width="6.95" height="25.21" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-20 开 200.99 · 高 201.58 · 低 195.50 · 收 196.89 · 量 8.72347e+06</title>
-<line x1="667.01" y1="394.26" x2="667.01" y2="424.05" stroke="#21b889" stroke-width="1.3"/>
-<rect x="663.53" y="397.15" width="6.95" height="20.09" fill="#21b889"/>
-<rect x="663.53" y="613.12" width="6.95" height="28.88" fill="#21b889" opacity="0.72"/>
+<line x1="656.15" y1="394.26" x2="656.15" y2="424.05" stroke="#21b889" stroke-width="1.3"/>
+<rect x="652.67" y="397.15" width="6.95" height="20.09" fill="#21b889"/>
+<rect x="652.67" y="613.12" width="6.95" height="28.88" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-21 开 198.00 · 高 198.87 · 低 194.30 · 收 195.85 · 量 6.16298e+06</title>
-<line x1="677.87" y1="407.54" x2="677.87" y2="429.93" stroke="#21b889" stroke-width="1.3"/>
-<rect x="674.39" y="411.80" width="6.95" height="10.54" fill="#21b889"/>
-<rect x="674.39" y="621.60" width="6.95" height="20.40" fill="#21b889" opacity="0.72"/>
+<line x1="667.01" y1="407.54" x2="667.01" y2="429.93" stroke="#21b889" stroke-width="1.3"/>
+<rect x="663.53" y="411.80" width="6.95" height="10.54" fill="#21b889"/>
+<rect x="663.53" y="621.60" width="6.95" height="20.40" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-22 开 195.79 · 高 197.83 · 低 190.27 · 收 190.27 · 量 8.15367e+06</title>
-<line x1="688.73" y1="412.63" x2="688.73" y2="449.68" stroke="#21b889" stroke-width="1.3"/>
-<rect x="685.25" y="422.63" width="6.95" height="27.05" fill="#21b889"/>
-<rect x="685.25" y="615.01" width="6.95" height="26.99" fill="#21b889" opacity="0.72"/>
+<line x1="677.87" y1="412.63" x2="677.87" y2="449.68" stroke="#21b889" stroke-width="1.3"/>
+<rect x="674.39" y="422.63" width="6.95" height="27.05" fill="#21b889"/>
+<rect x="674.39" y="615.01" width="6.95" height="26.99" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-23 开 189.00 · 高 214.00 · 低 185.85 · 收 213.85 · 量 2.6887e+07</title>
-<line x1="699.59" y1="333.40" x2="699.59" y2="471.34" stroke="#f05268" stroke-width="1.3"/>
-<rect x="696.11" y="334.13" width="6.95" height="121.76" fill="#f05268"/>
-<rect x="696.11" y="553.00" width="6.95" height="89.00" fill="#f05268" opacity="0.72"/>
+<line x1="688.73" y1="333.40" x2="688.73" y2="471.34" stroke="#f05268" stroke-width="1.3"/>
+<rect x="685.25" y="334.13" width="6.95" height="121.76" fill="#f05268"/>
+<rect x="685.25" y="553.00" width="6.95" height="89.00" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-26 开 208.80 · 高 212.50 · 低 207.86 · 收 208.48 · 量 1.27466e+07</title>
-<line x1="710.45" y1="340.75" x2="710.45" y2="363.49" stroke="#21b889" stroke-width="1.3"/>
-<rect x="706.97" y="358.88" width="6.95" height="1.57" fill="#21b889"/>
-<rect x="706.97" y="599.81" width="6.95" height="42.19" fill="#21b889" opacity="0.72"/>
+<line x1="699.59" y1="340.75" x2="699.59" y2="363.49" stroke="#21b889" stroke-width="1.3"/>
+<rect x="696.11" y="358.88" width="6.95" height="1.57" fill="#21b889"/>
+<rect x="696.11" y="599.81" width="6.95" height="42.19" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-27 开 209.00 · 高 210.50 · 低 195.88 · 收 195.99 · 量 1.34422e+07</title>
-<line x1="721.31" y1="350.55" x2="721.31" y2="422.19" stroke="#21b889" stroke-width="1.3"/>
-<rect x="717.83" y="357.90" width="6.95" height="63.75" fill="#21b889"/>
-<rect x="717.83" y="597.50" width="6.95" height="44.50" fill="#21b889" opacity="0.72"/>
+<line x1="710.45" y1="350.55" x2="710.45" y2="422.19" stroke="#21b889" stroke-width="1.3"/>
+<rect x="706.97" y="357.90" width="6.95" height="63.75" fill="#21b889"/>
+<rect x="706.97" y="597.50" width="6.95" height="44.50" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-10-28 开 199.00 · 高 202.00 · 低 196.89 · 收 199.00 · 量 1.0405e+07</title>
-<line x1="732.17" y1="392.20" x2="732.17" y2="417.24" stroke="#94a3b8" stroke-width="1.3"/>
-<rect x="728.69" y="406.90" width="6.95" height="1.20" fill="#94a3b8"/>
-<rect x="728.69" y="607.56" width="6.95" height="34.44" fill="#94a3b8" opacity="0.72"/>
+<line x1="721.31" y1="392.20" x2="721.31" y2="417.24" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="717.83" y="406.90" width="6.95" height="1.20" fill="#94a3b8"/>
+<rect x="717.83" y="607.56" width="6.95" height="34.44" fill="#94a3b8" opacity="0.72"/>
 </g>
 <g><title>2026-10-29 开 196.80 · 高 207.57 · 低 195.51 · 收 200.69 · 量 1.20255e+07</title>
-<line x1="743.03" y1="364.91" x2="743.03" y2="424.00" stroke="#f05268" stroke-width="1.3"/>
-<rect x="739.55" y="398.62" width="6.95" height="19.06" fill="#f05268"/>
-<rect x="739.55" y="602.19" width="6.95" height="39.81" fill="#f05268" opacity="0.72"/>
+<line x1="732.17" y1="364.91" x2="732.17" y2="424.00" stroke="#f05268" stroke-width="1.3"/>
+<rect x="728.69" y="398.62" width="6.95" height="19.06" fill="#f05268"/>
+<rect x="728.69" y="602.19" width="6.95" height="39.81" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-10-30 开 197.80 · 高 202.00 · 低 190.11 · 收 190.90 · 量 1.34565e+07</title>
-<line x1="753.89" y1="392.20" x2="753.89" y2="450.46" stroke="#21b889" stroke-width="1.3"/>
-<rect x="750.41" y="412.78" width="6.95" height="33.81" fill="#21b889"/>
-<rect x="750.41" y="597.46" width="6.95" height="44.54" fill="#21b889" opacity="0.72"/>
+<line x1="743.03" y1="392.20" x2="743.03" y2="450.46" stroke="#21b889" stroke-width="1.3"/>
+<rect x="739.55" y="412.78" width="6.95" height="33.81" fill="#21b889"/>
+<rect x="739.55" y="597.46" width="6.95" height="44.54" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-02 开 196.00 · 高 212.00 · 低 196.00 · 收 207.74 · 量 2.24053e+07</title>
-<line x1="764.75" y1="343.20" x2="764.75" y2="421.60" stroke="#f05268" stroke-width="1.3"/>
-<rect x="761.27" y="364.07" width="6.95" height="57.53" fill="#f05268"/>
-<rect x="761.27" y="567.84" width="6.95" height="74.16" fill="#f05268" opacity="0.72"/>
+<line x1="753.89" y1="343.20" x2="753.89" y2="421.60" stroke="#f05268" stroke-width="1.3"/>
+<rect x="750.41" y="364.07" width="6.95" height="57.53" fill="#f05268"/>
+<rect x="750.41" y="567.84" width="6.95" height="74.16" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-03 开 204.28 · 高 210.83 · 低 203.80 · 收 208.15 · 量 1.52114e+07</title>
-<line x1="775.61" y1="348.93" x2="775.61" y2="383.38" stroke="#f05268" stroke-width="1.3"/>
-<rect x="772.13" y="362.06" width="6.95" height="18.96" fill="#f05268"/>
-<rect x="772.13" y="591.65" width="6.95" height="50.35" fill="#f05268" opacity="0.72"/>
+<line x1="764.75" y1="348.93" x2="764.75" y2="383.38" stroke="#f05268" stroke-width="1.3"/>
+<rect x="761.27" y="362.06" width="6.95" height="18.96" fill="#f05268"/>
+<rect x="761.27" y="591.65" width="6.95" height="50.35" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-04 开 206.00 · 高 219.62 · 低 202.60 · 收 215.96 · 量 2.00828e+07</title>
-<line x1="786.47" y1="305.86" x2="786.47" y2="389.26" stroke="#f05268" stroke-width="1.3"/>
-<rect x="782.99" y="323.80" width="6.95" height="48.80" fill="#f05268"/>
-<rect x="782.99" y="575.52" width="6.95" height="66.48" fill="#f05268" opacity="0.72"/>
+<line x1="775.61" y1="305.86" x2="775.61" y2="389.26" stroke="#f05268" stroke-width="1.3"/>
+<rect x="772.13" y="323.80" width="6.95" height="48.80" fill="#f05268"/>
+<rect x="772.13" y="575.52" width="6.95" height="66.48" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-05 开 210.00 · 高 215.82 · 低 207.97 · 收 209.10 · 量 1.55986e+07</title>
-<line x1="797.33" y1="324.48" x2="797.33" y2="362.95" stroke="#21b889" stroke-width="1.3"/>
-<rect x="793.85" y="353.00" width="6.95" height="4.41" fill="#21b889"/>
-<rect x="793.85" y="590.37" width="6.95" height="51.63" fill="#21b889" opacity="0.72"/>
+<line x1="786.47" y1="324.48" x2="786.47" y2="362.95" stroke="#21b889" stroke-width="1.3"/>
+<rect x="782.99" y="353.00" width="6.95" height="4.41" fill="#21b889"/>
+<rect x="782.99" y="590.37" width="6.95" height="51.63" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-06 开 202.30 · 高 208.47 · 低 202.01 · 收 202.60 · 量 1.0601e+07</title>
-<line x1="808.19" y1="360.50" x2="808.19" y2="392.15" stroke="#f05268" stroke-width="1.3"/>
-<rect x="804.71" y="389.26" width="6.95" height="1.47" fill="#f05268"/>
-<rect x="804.71" y="606.91" width="6.95" height="35.09" fill="#f05268" opacity="0.72"/>
+<line x1="797.33" y1="360.50" x2="797.33" y2="392.15" stroke="#f05268" stroke-width="1.3"/>
+<rect x="793.85" y="389.26" width="6.95" height="1.47" fill="#f05268"/>
+<rect x="793.85" y="606.91" width="6.95" height="35.09" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-09 开 204.60 · 高 207.63 · 低 203.00 · 收 203.51 · 量 7.50117e+06</title>
-<line x1="819.05" y1="364.61" x2="819.05" y2="387.30" stroke="#21b889" stroke-width="1.3"/>
-<rect x="815.57" y="379.46" width="6.95" height="5.34" fill="#21b889"/>
-<rect x="815.57" y="617.17" width="6.95" height="24.83" fill="#21b889" opacity="0.72"/>
+<line x1="808.19" y1="364.61" x2="808.19" y2="387.30" stroke="#21b889" stroke-width="1.3"/>
+<rect x="804.71" y="379.46" width="6.95" height="5.34" fill="#21b889"/>
+<rect x="804.71" y="617.17" width="6.95" height="24.83" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-10 开 206.21 · 高 206.98 · 低 200.05 · 收 201.99 · 量 9.39649e+06</title>
-<line x1="829.91" y1="367.80" x2="829.91" y2="401.75" stroke="#21b889" stroke-width="1.3"/>
-<rect x="826.43" y="371.57" width="6.95" height="20.68" fill="#21b889"/>
-<rect x="826.43" y="610.90" width="6.95" height="31.10" fill="#21b889" opacity="0.72"/>
+<line x1="819.05" y1="367.80" x2="819.05" y2="401.75" stroke="#21b889" stroke-width="1.3"/>
+<rect x="815.57" y="371.57" width="6.95" height="20.68" fill="#21b889"/>
+<rect x="815.57" y="610.90" width="6.95" height="31.10" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-11 开 200.38 · 高 203.23 · 低 199.00 · 收 201.59 · 量 7.13389e+06</title>
-<line x1="840.77" y1="386.17" x2="840.77" y2="406.90" stroke="#f05268" stroke-width="1.3"/>
-<rect x="837.29" y="394.21" width="6.95" height="5.93" fill="#f05268"/>
-<rect x="837.29" y="618.39" width="6.95" height="23.61" fill="#f05268" opacity="0.72"/>
+<line x1="829.91" y1="386.17" x2="829.91" y2="406.90" stroke="#f05268" stroke-width="1.3"/>
+<rect x="826.43" y="394.21" width="6.95" height="5.93" fill="#f05268"/>
+<rect x="826.43" y="618.39" width="6.95" height="23.61" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-12 开 201.60 · 高 203.55 · 低 199.04 · 收 200.78 · 量 8.74827e+06</title>
-<line x1="851.63" y1="384.60" x2="851.63" y2="406.70" stroke="#21b889" stroke-width="1.3"/>
-<rect x="848.15" y="394.16" width="6.95" height="4.02" fill="#21b889"/>
-<rect x="848.15" y="613.04" width="6.95" height="28.96" fill="#21b889" opacity="0.72"/>
+<line x1="840.77" y1="384.60" x2="840.77" y2="406.70" stroke="#21b889" stroke-width="1.3"/>
+<rect x="837.29" y="394.16" width="6.95" height="4.02" fill="#21b889"/>
+<rect x="837.29" y="613.04" width="6.95" height="28.96" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-13 开 199.11 · 高 203.91 · 低 197.56 · 收 198.28 · 量 1.00796e+07</title>
-<line x1="862.49" y1="382.84" x2="862.49" y2="413.96" stroke="#21b889" stroke-width="1.3"/>
-<rect x="859.01" y="406.36" width="6.95" height="4.07" fill="#21b889"/>
-<rect x="859.01" y="608.63" width="6.95" height="33.37" fill="#21b889" opacity="0.72"/>
+<line x1="851.63" y1="382.84" x2="851.63" y2="413.96" stroke="#21b889" stroke-width="1.3"/>
+<rect x="848.15" y="406.36" width="6.95" height="4.07" fill="#21b889"/>
+<rect x="848.15" y="608.63" width="6.95" height="33.37" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-16 开 197.99 · 高 201.97 · 低 196.66 · 收 198.20 · 量 9.42433e+06</title>
-<line x1="873.35" y1="392.35" x2="873.35" y2="418.37" stroke="#f05268" stroke-width="1.3"/>
-<rect x="869.87" y="410.82" width="6.95" height="1.20" fill="#f05268"/>
-<rect x="869.87" y="610.80" width="6.95" height="31.20" fill="#f05268" opacity="0.72"/>
+<line x1="862.49" y1="392.35" x2="862.49" y2="418.37" stroke="#f05268" stroke-width="1.3"/>
+<rect x="859.01" y="410.82" width="6.95" height="1.20" fill="#f05268"/>
+<rect x="859.01" y="610.80" width="6.95" height="31.20" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-17 开 197.00 · 高 198.90 · 低 192.50 · 收 195.20 · 量 9.33574e+06</title>
-<line x1="884.21" y1="407.39" x2="884.21" y2="438.75" stroke="#21b889" stroke-width="1.3"/>
-<rect x="880.73" y="416.70" width="6.95" height="8.82" fill="#21b889"/>
-<rect x="880.73" y="611.10" width="6.95" height="30.90" fill="#21b889" opacity="0.72"/>
+<line x1="873.35" y1="407.39" x2="873.35" y2="438.75" stroke="#21b889" stroke-width="1.3"/>
+<rect x="869.87" y="416.70" width="6.95" height="8.82" fill="#21b889"/>
+<rect x="869.87" y="611.10" width="6.95" height="30.90" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-18 开 195.16 · 高 197.95 · 低 193.69 · 收 196.98 · 量 6.69163e+06</title>
-<line x1="895.07" y1="412.05" x2="895.07" y2="432.92" stroke="#f05268" stroke-width="1.3"/>
-<rect x="891.59" y="416.80" width="6.95" height="8.92" fill="#f05268"/>
-<rect x="891.59" y="619.85" width="6.95" height="22.15" fill="#f05268" opacity="0.72"/>
+<line x1="884.21" y1="412.05" x2="884.21" y2="432.92" stroke="#f05268" stroke-width="1.3"/>
+<rect x="880.73" y="416.80" width="6.95" height="8.92" fill="#f05268"/>
+<rect x="880.73" y="619.85" width="6.95" height="22.15" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-19 开 196.50 · 高 198.60 · 低 195.19 · 收 197.93 · 量 6.0669e+06</title>
-<line x1="905.93" y1="408.86" x2="905.93" y2="425.57" stroke="#f05268" stroke-width="1.3"/>
-<rect x="902.45" y="412.14" width="6.95" height="7.01" fill="#f05268"/>
-<rect x="902.45" y="621.92" width="6.95" height="20.08" fill="#f05268" opacity="0.72"/>
+<line x1="895.07" y1="408.86" x2="895.07" y2="425.57" stroke="#f05268" stroke-width="1.3"/>
+<rect x="891.59" y="412.14" width="6.95" height="7.01" fill="#f05268"/>
+<rect x="891.59" y="621.92" width="6.95" height="20.08" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-20 开 195.00 · 高 201.60 · 低 195.00 · 收 199.03 · 量 1.03766e+07</title>
-<line x1="916.79" y1="394.16" x2="916.79" y2="426.50" stroke="#f05268" stroke-width="1.3"/>
-<rect x="913.31" y="406.75" width="6.95" height="19.75" fill="#f05268"/>
-<rect x="913.31" y="607.65" width="6.95" height="34.35" fill="#f05268" opacity="0.72"/>
+<line x1="905.93" y1="394.16" x2="905.93" y2="426.50" stroke="#f05268" stroke-width="1.3"/>
+<rect x="902.45" y="406.75" width="6.95" height="19.75" fill="#f05268"/>
+<rect x="902.45" y="607.65" width="6.95" height="34.35" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-23 开 199.89 · 高 203.09 · 低 197.34 · 收 201.60 · 量 1.00845e+07</title>
-<line x1="927.65" y1="386.86" x2="927.65" y2="415.03" stroke="#f05268" stroke-width="1.3"/>
-<rect x="924.17" y="394.16" width="6.95" height="8.38" fill="#f05268"/>
-<rect x="924.17" y="608.62" width="6.95" height="33.38" fill="#f05268" opacity="0.72"/>
+<line x1="916.79" y1="386.86" x2="916.79" y2="415.03" stroke="#f05268" stroke-width="1.3"/>
+<rect x="913.31" y="394.16" width="6.95" height="8.38" fill="#f05268"/>
+<rect x="913.31" y="608.62" width="6.95" height="33.38" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-24 开 202.26 · 高 203.00 · 低 196.66 · 收 197.70 · 量 1.02601e+07</title>
-<line x1="938.51" y1="387.30" x2="938.51" y2="418.37" stroke="#21b889" stroke-width="1.3"/>
-<rect x="935.03" y="390.93" width="6.95" height="22.34" fill="#21b889"/>
-<rect x="935.03" y="608.04" width="6.95" height="33.96" fill="#21b889" opacity="0.72"/>
+<line x1="927.65" y1="387.30" x2="927.65" y2="418.37" stroke="#21b889" stroke-width="1.3"/>
+<rect x="924.17" y="390.93" width="6.95" height="22.34" fill="#21b889"/>
+<rect x="924.17" y="608.04" width="6.95" height="33.96" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-25 开 195.30 · 高 197.50 · 低 193.03 · 收 194.57 · 量 6.43859e+06</title>
-<line x1="949.37" y1="414.25" x2="949.37" y2="436.15" stroke="#21b889" stroke-width="1.3"/>
-<rect x="945.89" y="425.03" width="6.95" height="3.58" fill="#21b889"/>
-<rect x="945.89" y="620.69" width="6.95" height="21.31" fill="#21b889" opacity="0.72"/>
+<line x1="938.51" y1="414.25" x2="938.51" y2="436.15" stroke="#21b889" stroke-width="1.3"/>
+<rect x="935.03" y="425.03" width="6.95" height="3.58" fill="#21b889"/>
+<rect x="935.03" y="620.69" width="6.95" height="21.31" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-26 开 195.66 · 高 197.99 · 低 188.50 · 收 192.57 · 量 8.1057e+06</title>
-<line x1="960.23" y1="411.85" x2="960.23" y2="458.35" stroke="#21b889" stroke-width="1.3"/>
-<rect x="956.75" y="423.27" width="6.95" height="15.14" fill="#21b889"/>
-<rect x="956.75" y="615.17" width="6.95" height="26.83" fill="#21b889" opacity="0.72"/>
+<line x1="949.37" y1="411.85" x2="949.37" y2="458.35" stroke="#21b889" stroke-width="1.3"/>
+<rect x="945.89" y="423.27" width="6.95" height="15.14" fill="#21b889"/>
+<rect x="945.89" y="615.17" width="6.95" height="26.83" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-11-27 开 192.50 · 高 212.10 · 低 189.46 · 收 210.90 · 量 2.25985e+07</title>
-<line x1="971.09" y1="342.71" x2="971.09" y2="453.65" stroke="#f05268" stroke-width="1.3"/>
-<rect x="967.61" y="348.59" width="6.95" height="90.16" fill="#f05268"/>
-<rect x="967.61" y="567.20" width="6.95" height="74.80" fill="#f05268" opacity="0.72"/>
+<line x1="960.23" y1="342.71" x2="960.23" y2="453.65" stroke="#f05268" stroke-width="1.3"/>
+<rect x="956.75" y="348.59" width="6.95" height="90.16" fill="#f05268"/>
+<rect x="956.75" y="567.20" width="6.95" height="74.80" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-11-30 开 205.00 · 高 210.16 · 低 203.71 · 收 209.00 · 量 1.85223e+07</title>
-<line x1="981.95" y1="352.22" x2="981.95" y2="383.82" stroke="#f05268" stroke-width="1.3"/>
-<rect x="978.47" y="357.90" width="6.95" height="19.60" fill="#f05268"/>
-<rect x="978.47" y="580.69" width="6.95" height="61.31" fill="#f05268" opacity="0.72"/>
+<line x1="971.09" y1="352.22" x2="971.09" y2="383.82" stroke="#f05268" stroke-width="1.3"/>
+<rect x="967.61" y="357.90" width="6.95" height="19.60" fill="#f05268"/>
+<rect x="967.61" y="580.69" width="6.95" height="61.31" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-01 开 207.00 · 高 208.02 · 低 201.60 · 收 201.95 · 量 1.07357e+07</title>
-<line x1="992.81" y1="362.70" x2="992.81" y2="394.16" stroke="#21b889" stroke-width="1.3"/>
-<rect x="989.33" y="367.70" width="6.95" height="24.75" fill="#21b889"/>
-<rect x="989.33" y="606.46" width="6.95" height="35.54" fill="#21b889" opacity="0.72"/>
+<line x1="981.95" y1="362.70" x2="981.95" y2="394.16" stroke="#21b889" stroke-width="1.3"/>
+<rect x="978.47" y="367.70" width="6.95" height="24.75" fill="#21b889"/>
+<rect x="978.47" y="606.46" width="6.95" height="35.54" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-02 开 202.01 · 高 203.64 · 低 198.50 · 收 201.57 · 量 1.12101e+07</title>
-<line x1="1003.67" y1="384.16" x2="1003.67" y2="409.35" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1000.19" y="392.15" width="6.95" height="2.16" fill="#21b889"/>
-<rect x="1000.19" y="604.89" width="6.95" height="37.11" fill="#21b889" opacity="0.72"/>
+<line x1="992.81" y1="384.16" x2="992.81" y2="409.35" stroke="#21b889" stroke-width="1.3"/>
+<rect x="989.33" y="392.15" width="6.95" height="2.16" fill="#21b889"/>
+<rect x="989.33" y="604.89" width="6.95" height="37.11" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-03 开 199.99 · 高 205.14 · 低 199.66 · 收 203.50 · 量 9.4636e+06</title>
-<line x1="1014.53" y1="376.81" x2="1014.53" y2="403.67" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1011.05" y="384.85" width="6.95" height="17.20" fill="#f05268"/>
-<rect x="1011.05" y="610.67" width="6.95" height="31.33" fill="#f05268" opacity="0.72"/>
+<line x1="1003.67" y1="376.81" x2="1003.67" y2="403.67" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1000.19" y="384.85" width="6.95" height="17.20" fill="#f05268"/>
+<rect x="1000.19" y="610.67" width="6.95" height="31.33" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-04 开 203.99 · 高 204.57 · 低 198.08 · 收 198.16 · 量 1.07167e+07</title>
-<line x1="1025.39" y1="379.61" x2="1025.39" y2="411.41" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1021.91" y="382.45" width="6.95" height="28.57" fill="#21b889"/>
-<rect x="1021.91" y="606.53" width="6.95" height="35.47" fill="#21b889" opacity="0.72"/>
+<line x1="1014.53" y1="379.61" x2="1014.53" y2="411.41" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1011.05" y="382.45" width="6.95" height="28.57" fill="#21b889"/>
+<rect x="1011.05" y="606.53" width="6.95" height="35.47" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-07 开 196.99 · 高 201.89 · 低 196.50 · 收 199.00 · 量 8.56054e+06</title>
-<line x1="1036.25" y1="392.74" x2="1036.25" y2="419.15" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1032.77" y="406.90" width="6.95" height="9.85" fill="#f05268"/>
-<rect x="1032.77" y="613.66" width="6.95" height="28.34" fill="#f05268" opacity="0.72"/>
+<line x1="1025.39" y1="392.74" x2="1025.39" y2="419.15" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1021.91" y="406.90" width="6.95" height="9.85" fill="#f05268"/>
+<rect x="1021.91" y="613.66" width="6.95" height="28.34" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-08 开 198.01 · 高 203.00 · 低 197.50 · 收 201.13 · 量 6.62391e+06</title>
-<line x1="1047.11" y1="387.30" x2="1047.11" y2="414.25" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1043.63" y="396.46" width="6.95" height="15.29" fill="#f05268"/>
-<rect x="1043.63" y="620.07" width="6.95" height="21.93" fill="#f05268" opacity="0.72"/>
+<line x1="1036.25" y1="387.30" x2="1036.25" y2="414.25" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1032.77" y="396.46" width="6.95" height="15.29" fill="#f05268"/>
+<rect x="1032.77" y="620.07" width="6.95" height="21.93" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-09 开 199.30 · 高 202.30 · 低 198.00 · 收 200.23 · 量 7.23779e+06</title>
-<line x1="1057.97" y1="390.73" x2="1057.97" y2="411.80" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1054.49" y="400.87" width="6.95" height="4.56" fill="#f05268"/>
-<rect x="1054.49" y="618.04" width="6.95" height="23.96" fill="#f05268" opacity="0.72"/>
+<line x1="1047.11" y1="390.73" x2="1047.11" y2="411.80" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1043.63" y="400.87" width="6.95" height="4.56" fill="#f05268"/>
+<rect x="1043.63" y="618.04" width="6.95" height="23.96" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-10 开 201.79 · 高 205.70 · 低 200.07 · 收 202.32 · 量 8.38964e+06</title>
-<line x1="1068.83" y1="374.07" x2="1068.83" y2="401.66" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1065.35" y="390.63" width="6.95" height="2.60" fill="#f05268"/>
-<rect x="1065.35" y="614.23" width="6.95" height="27.77" fill="#f05268" opacity="0.72"/>
+<line x1="1057.97" y1="374.07" x2="1057.97" y2="401.66" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1054.49" y="390.63" width="6.95" height="2.60" fill="#f05268"/>
+<rect x="1054.49" y="614.23" width="6.95" height="27.77" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-11 开 199.00 · 高 199.99 · 低 195.78 · 收 196.88 · 量 1.0229e+07</title>
-<line x1="1079.69" y1="402.05" x2="1079.69" y2="422.68" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1076.21" y="406.90" width="6.95" height="10.39" fill="#21b889"/>
-<rect x="1076.21" y="608.14" width="6.95" height="33.86" fill="#21b889" opacity="0.72"/>
+<line x1="1068.83" y1="402.05" x2="1068.83" y2="422.68" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1065.35" y="406.90" width="6.95" height="10.39" fill="#21b889"/>
+<rect x="1065.35" y="608.14" width="6.95" height="33.86" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-14 开 197.69 · 高 199.69 · 低 197.06 · 收 198.33 · 量 4.68115e+06</title>
-<line x1="1090.55" y1="403.52" x2="1090.55" y2="416.41" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1087.07" y="410.18" width="6.95" height="3.14" fill="#f05268"/>
-<rect x="1087.07" y="626.50" width="6.95" height="15.50" fill="#f05268" opacity="0.72"/>
+<line x1="1079.69" y1="403.52" x2="1079.69" y2="416.41" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1076.21" y="410.18" width="6.95" height="3.14" fill="#f05268"/>
+<rect x="1076.21" y="626.50" width="6.95" height="15.50" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-15 开 197.48 · 高 198.70 · 低 196.30 · 收 197.99 · 量 3.55158e+06</title>
-<line x1="1101.41" y1="408.37" x2="1101.41" y2="420.13" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1097.93" y="411.85" width="6.95" height="2.50" fill="#f05268"/>
-<rect x="1097.93" y="630.24" width="6.95" height="11.76" fill="#f05268" opacity="0.72"/>
+<line x1="1090.55" y1="408.37" x2="1090.55" y2="420.13" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1087.07" y="411.85" width="6.95" height="2.50" fill="#f05268"/>
+<rect x="1087.07" y="630.24" width="6.95" height="11.76" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-16 开 197.00 · 高 197.80 · 低 194.27 · 收 195.79 · 量 6.55375e+06</title>
-<line x1="1112.27" y1="412.78" x2="1112.27" y2="430.08" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1108.79" y="416.70" width="6.95" height="5.93" fill="#21b889"/>
-<rect x="1108.79" y="620.31" width="6.95" height="21.69" fill="#21b889" opacity="0.72"/>
+<line x1="1101.41" y1="412.78" x2="1101.41" y2="430.08" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1097.93" y="416.70" width="6.95" height="5.93" fill="#21b889"/>
+<rect x="1097.93" y="620.31" width="6.95" height="21.69" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-17 开 196.01 · 高 196.99 · 低 193.33 · 收 193.79 · 量 6.4671e+06</title>
-<line x1="1123.13" y1="416.75" x2="1123.13" y2="434.68" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1119.65" y="421.55" width="6.95" height="10.88" fill="#21b889"/>
-<rect x="1119.65" y="620.59" width="6.95" height="21.41" fill="#21b889" opacity="0.72"/>
+<line x1="1112.27" y1="416.75" x2="1112.27" y2="434.68" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1108.79" y="421.55" width="6.95" height="10.88" fill="#21b889"/>
+<rect x="1108.79" y="620.59" width="6.95" height="21.41" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-18 开 195.00 · 高 195.40 · 低 193.56 · 收 195.00 · 量 5.14695e+06</title>
-<line x1="1133.99" y1="424.54" x2="1133.99" y2="433.56" stroke="#94a3b8" stroke-width="1.3"/>
-<rect x="1130.51" y="426.50" width="6.95" height="1.20" fill="#94a3b8"/>
-<rect x="1130.51" y="624.96" width="6.95" height="17.04" fill="#94a3b8" opacity="0.72"/>
+<line x1="1123.13" y1="424.54" x2="1123.13" y2="433.56" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="1119.65" y="426.50" width="6.95" height="1.20" fill="#94a3b8"/>
+<rect x="1119.65" y="624.96" width="6.95" height="17.04" fill="#94a3b8" opacity="0.72"/>
 </g>
 <g><title>2026-12-21 开 194.80 · 高 199.37 · 低 194.20 · 收 197.75 · 量 7.66207e+06</title>
-<line x1="1144.85" y1="405.09" x2="1144.85" y2="430.42" stroke="#f05268" stroke-width="1.3"/>
-<rect x="1141.37" y="413.02" width="6.95" height="14.45" fill="#f05268"/>
-<rect x="1141.37" y="616.64" width="6.95" height="25.36" fill="#f05268" opacity="0.72"/>
+<line x1="1133.99" y1="405.09" x2="1133.99" y2="430.42" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1130.51" y="413.02" width="6.95" height="14.45" fill="#f05268"/>
+<rect x="1130.51" y="616.64" width="6.95" height="25.36" fill="#f05268" opacity="0.72"/>
 </g>
 <g><title>2026-12-22 开 197.00 · 高 197.99 · 低 195.00 · 收 195.20 · 量 5.54057e+06</title>
-<line x1="1155.71" y1="411.85" x2="1155.71" y2="426.50" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1152.23" y="416.70" width="6.95" height="8.82" fill="#21b889"/>
-<rect x="1152.23" y="623.66" width="6.95" height="18.34" fill="#21b889" opacity="0.72"/>
+<line x1="1144.85" y1="411.85" x2="1144.85" y2="426.50" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1141.37" y="416.70" width="6.95" height="8.82" fill="#21b889"/>
+<rect x="1141.37" y="623.66" width="6.95" height="18.34" fill="#21b889" opacity="0.72"/>
 </g>
 <g><title>2026-12-23 开 195.30 · 高 196.40 · 低 193.07 · 收 193.55 · 量 5.05451e+06</title>
-<line x1="1166.57" y1="419.64" x2="1166.57" y2="435.96" stroke="#21b889" stroke-width="1.3"/>
-<rect x="1163.09" y="425.03" width="6.95" height="8.57" fill="#21b889"/>
-<rect x="1163.09" y="625.27" width="6.95" height="16.73" fill="#21b889" opacity="0.72"/>
+<line x1="1155.71" y1="419.64" x2="1155.71" y2="435.96" stroke="#21b889" stroke-width="1.3"/>
+<rect x="1152.23" y="425.03" width="6.95" height="8.57" fill="#21b889"/>
+<rect x="1152.23" y="625.27" width="6.95" height="16.73" fill="#21b889" opacity="0.72"/>
 </g>
-<polyline points="134.87,256.53 145.73,238.57 156.59,225.73 167.45,220.96 178.31,213.69 189.17,211.26 200.03,219.43 210.89,226.35 221.75,235.72 232.61,238.18 243.47,242.19 254.33,252.97 265.19,264.43 276.05,272.39 286.91,291.29 297.77,307.38 308.63,307.29 319.49,294.55 330.35,286.35 341.21,274.12 352.07,262.80 362.93,268.61 373.79,282.06 384.65,290.39 395.51,302.43 406.37,314.25 417.23,314.94 428.09,318.56 438.95,333.26 449.81,344.40 460.67,355.15 471.53,363.78 482.39,378.24 493.25,378.05 504.11,373.04 514.97,366.80 525.83,365.63 536.69,362.44 547.55,371.21 558.41,381.74 569.27,394.59 580.13,411.58 590.99,415.18 601.85,413.65 612.71,412.07 623.57,409.98 634.43,400.03 645.29,398.13 656.15,395.78 667.01,400.12 677.87,403.40 688.73,414.36 699.59,403.11 710.45,396.77 721.31,397.65 732.17,394.56 743.03,384.35 753.89,406.84 764.75,407.57 775.61,395.65 786.47,379.03 797.33,370.79 808.19,359.32 819.05,363.47 829.91,369.50 840.77,383.59 851.63,391.74 862.49,395.97 873.35,401.18 884.21,407.83 895.07,412.35 905.93,415.14 916.79,414.41 927.65,411.07 938.51,408.62 949.37,410.99 960.23,416.24 971.09,404.61 981.95,397.35 992.81,393.19 1003.67,386.33 1014.53,375.62 1025.39,388.10 1036.25,397.90 1047.11,398.71 1057.97,400.02 1068.83,401.18 1079.69,402.43 1090.55,403.09 1101.41,406.17 1112.27,410.52 1123.13,418.88 1133.99,420.72 1144.85,421.29 1155.71,424.02 1166.57,426.22" fill="none" stroke="#f5c451" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
-<polyline points="297.77,254.34 308.63,254.56 319.49,252.77 330.35,253.86 341.21,254.32 352.07,255.91 362.93,262.08 373.79,266.85 384.65,271.21 395.51,276.51 406.37,281.66 417.23,285.95 428.09,289.90 438.95,295.60 449.81,303.06 460.67,309.89 471.53,313.66 482.39,318.35 493.25,322.01 504.11,323.50 514.97,324.75 525.83,328.24 536.69,335.33 547.55,343.23 558.41,350.40 569.27,357.70 580.13,363.98 590.99,368.61 601.85,374.04 612.71,377.81 623.57,381.63 634.43,385.26 645.29,388.50 656.15,389.67 667.01,391.74 677.87,393.69 688.73,397.90 699.59,394.71 710.45,394.35 721.31,397.90 732.17,400.63 743.03,402.58 753.89,405.81 764.75,403.44 775.61,401.37 786.47,396.74 797.33,392.38 808.19,391.85 819.05,390.89 829.91,390.73 840.77,390.14 851.63,390.31 862.49,391.31 873.35,392.24 884.21,392.66 895.07,392.38 905.93,390.50 916.79,394.14 927.65,395.82 938.51,395.40 949.37,396.49 960.23,398.48 971.09,393.58 981.95,393.27 992.81,394.79 1003.67,398.31 1014.53,399.68 1025.39,400.77 1036.25,401.88 1047.11,402.09 1057.97,402.42 1068.83,402.04 1079.69,402.39 1090.55,402.36 1101.41,401.67 1112.27,401.96 1123.13,402.98 1133.99,403.96 1144.85,404.91 1155.71,405.52 1166.57,405.77" fill="none" stroke="#65a9ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+<g><title>2026-12-24 开 193.66 · 高 195.10 · 低 193.14 · 收 195.00 · 量 3.7478e+06</title>
+<line x1="1166.57" y1="426.01" x2="1166.57" y2="435.61" stroke="#f05268" stroke-width="1.3"/>
+<rect x="1163.09" y="426.50" width="6.95" height="6.57" fill="#f05268"/>
+<rect x="1163.09" y="629.59" width="6.95" height="12.41" fill="#f05268" opacity="0.72"/>
+</g>
+<polyline points="134.87,238.57 145.73,225.73 156.59,220.96 167.45,213.69 178.31,211.26 189.17,219.43 200.03,226.35 210.89,235.72 221.75,238.18 232.61,242.19 243.47,252.97 254.33,264.43 265.19,272.40 276.05,291.29 286.91,307.38 297.77,307.29 308.63,294.55 319.49,286.35 330.35,274.12 341.21,262.80 352.07,268.61 362.93,282.06 373.79,290.39 384.65,302.43 395.51,314.25 406.37,314.94 417.23,318.56 428.09,333.26 438.95,344.40 449.81,355.15 460.67,363.78 471.53,378.24 482.39,378.05 493.25,373.04 504.11,366.80 514.97,365.63 525.83,362.44 536.69,371.21 547.55,381.74 558.41,394.59 569.27,411.58 580.13,415.18 590.99,413.65 601.85,412.07 612.71,409.98 623.57,400.03 634.43,398.13 645.29,395.78 656.15,400.12 667.01,403.40 677.87,414.36 688.73,403.11 699.59,396.77 710.45,397.65 721.31,394.56 732.17,384.35 743.03,406.84 753.89,407.57 764.75,395.65 775.61,379.03 786.47,370.79 797.33,359.32 808.19,363.47 819.05,369.50 829.91,383.59 840.77,391.74 851.63,395.97 862.49,401.18 873.35,407.83 884.21,412.35 895.07,415.14 905.93,414.41 916.79,411.07 927.65,408.62 938.51,410.99 949.37,416.24 960.23,404.61 971.09,397.35 981.95,393.19 992.81,386.33 1003.67,375.62 1014.53,388.10 1025.39,397.90 1036.25,398.71 1047.11,400.02 1057.97,401.18 1068.83,402.43 1079.69,403.09 1090.55,406.17 1101.41,410.52 1112.27,418.88 1123.13,420.72 1133.99,421.29 1144.85,424.02 1155.71,426.22 1166.57,425.03" fill="none" stroke="#f5c451" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+<polyline points="297.77,254.56 308.63,252.77 319.49,253.86 330.35,254.32 341.21,255.91 352.07,262.08 362.93,266.85 373.79,271.21 384.65,276.51 395.51,281.66 406.37,285.95 417.23,289.90 428.09,295.60 438.95,303.06 449.81,309.89 460.67,313.66 471.53,318.35 482.39,322.01 493.25,323.50 504.11,324.75 514.97,328.24 525.83,335.33 536.69,343.23 547.55,350.40 558.41,357.70 569.27,363.98 580.13,368.61 590.99,374.04 601.85,377.81 612.71,381.63 623.57,385.26 634.43,388.50 645.29,389.67 656.15,391.74 667.01,393.69 677.87,397.90 688.73,394.71 699.59,394.35 710.45,397.90 721.31,400.63 732.17,402.58 743.03,405.81 753.89,403.44 764.75,401.37 775.61,396.74 786.47,392.38 797.33,391.85 808.19,390.89 819.05,390.73 829.91,390.14 840.77,390.31 851.63,391.31 862.49,392.24 873.35,392.66 884.21,392.38 895.07,390.50 905.93,394.14 916.79,395.82 927.65,395.40 938.51,396.49 949.37,398.48 960.23,393.58 971.09,393.27 981.95,394.79 992.81,398.31 1003.67,399.68 1014.53,400.77 1025.39,401.88 1036.25,402.09 1047.11,402.42 1057.97,402.04 1068.83,402.39 1079.69,402.36 1090.55,401.67 1101.41,401.96 1112.27,402.98 1123.13,403.96 1133.99,404.91 1144.85,405.52 1155.71,405.77 1166.57,405.18" fill="none" stroke="#65a9ff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
 <line x1="91.4" y1="642" x2="91.4" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="91.4" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">07-29</text>
+<text x="91.4" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">07-30</text>
 <line x1="210.9" y1="642" x2="210.9" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="210.9" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">08-13</text>
+<text x="210.9" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">08-14</text>
 <line x1="330.4" y1="642" x2="330.4" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="330.4" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">08-28</text>
+<text x="330.4" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">08-31</text>
 <line x1="449.8" y1="642" x2="449.8" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="449.8" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">09-14</text>
+<text x="449.8" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">09-15</text>
 <line x1="569.3" y1="642" x2="569.3" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="569.3" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">09-30</text>
+<text x="569.3" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">10-08</text>
 <line x1="688.7" y1="642" x2="688.7" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="688.7" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">10-22</text>
+<text x="688.7" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">10-23</text>
 <line x1="808.2" y1="642" x2="808.2" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="808.2" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">11-06</text>
+<text x="808.2" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">11-09</text>
 <line x1="927.6" y1="642" x2="927.6" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="927.6" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">11-23</text>
+<text x="927.6" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">11-24</text>
 <line x1="1047.1" y1="642" x2="1047.1" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="1047.1" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">12-08</text>
+<text x="1047.1" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">12-09</text>
 <line x1="1166.6" y1="642" x2="1166.6" y2="646" stroke="#8491a0" stroke-width="1"/>
-<text x="1166.6" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">12-23</text>
+<text x="1166.6" y="665.0" font-size="12" font-weight="400" text-anchor="middle" fill="#8491a0">12-24</text>
 <rect x="86" y="682" width="10" height="10" rx="2" fill="#f05268"/>
 <text x="102.0" y="691.0" font-size="12" font-weight="400" text-anchor="start" fill="#c8d0da">上涨</text>
 <rect x="148" y="682" width="10" height="10" rx="2" fill="#21b889"/>
